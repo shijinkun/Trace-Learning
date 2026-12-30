@@ -1,24 +1,64 @@
-# 芽迹 Trace
+<p align="center">
+  <img src="docs/media/trace.svg" width="100%" alt="芽迹 Trace · AI 学习伙伴。陪你把没讲清的问题，再想一遍。">
+</p>
 
-简体中文 · [English](README.en.md) · [本机使用指南](docs/setup.md) · [代码与数据流](docs/architecture.md) · [个人自用许可](LICENSE)
+<p align="center">
+  <strong><a href="#run">本机运行</a></strong>&ensp;·&ensp;<a href="docs/setup.md">配置</a>&ensp;·&ensp;<a href="docs/architecture.md">架构</a>&ensp;·&ensp;<a href="LICENSE">许可</a>&ensp;·&ensp;<a href="README.en.md">English</a>
+</p>
 
-**讨论结束后，最容易忘的是那个还没讲明白的问题。** 芽迹把学习小组、笔记和主动复习放在一起。你可以随时问学习伙伴「团子」，也可以把一次讨论里的分歧留到下一轮验证。
+<p align="center">
+  <strong>芽迹 Trace</strong> 帮你从讨论中找到复习重点。<br>
+  对照笔记，再用自己的话把问题讲清楚。
+</p>
 
-## 从一句「为什么」开始
+## <img src="docs/media/discuss.svg" width="30" height="30" align="absmiddle" alt=""> 讨论结束了，还有个问题
 
-> 公交车刹车时，人为什么会向前倾？
->
-> 是因为有一股向前的力吗？怎么验证？
+> **「公交车刹车时，人为什么会向前倾？」**<br>「是不是有一股向前的力？我们怎么验证？」
 
-在芽迹里，这样的猜想可以保留为**待解问题**。打开「总结与建议」，先看哪些发言获得了授权，再让团子整理讨论要点、疑问和下一步建议。点「带回讨论」后，建议会出现在输入框里。改好、确认，再发送。
+在「学习小组」打开「总结与建议」，核对已授权的发言。团子整理了讨论要点，把「是否有向前的力」留作**待解问题**，并给出验证思路。
 
-![示例小组从讨论刹车现象，到核对授权发言、生成复盘并把建议带回草稿](docs/media/discussion.gif)
+![从讨论刹车现象，到核对三条授权发言、生成复盘，再把建议带回输入框](docs/media/discussion.gif)
 
-**发言默认不参与复盘。** 至少两位发言者分别授权后，服务端才会选取发起人可见、已获授权的最近 24 条发言，每条最多 240 字。只有配置 DeepSeek 时，真人讨论复盘才会调用在线模型。昵称会换成代号，正文仍可能透露身份。撤回授权只影响后续请求。[查看授权与数据处理细节](docs/architecture.md)
+**发言默认不参与复盘**，至少需要两位发言者分别授权。「带回讨论」只把建议填入草稿，改好后由你发送。
 
-## 在自己的电脑上试试
+<details>
+<summary>哪些内容会发送给模型？</summary>
 
-使用 Node.js 24.x（至少 24.14.0）。本地模式无需安装 npm 依赖，也无需密钥。
+只有配置 DeepSeek 时，真人讨论复盘才会调用在线模型。确认后，服务端选取发起人可见、仍有授权的最近 24 条发言，每条最多 240 字。昵称会换成代号，正文仍可能透露身份。撤回授权只影响后续请求。
+
+其他模式使用本地规则整理。[查看授权与数据处理细节](docs/architecture.md)
+
+</details>
+
+## <img src="docs/media/notes.svg" width="30" height="30" align="absmiddle" alt=""> 一个人的晚自习
+
+- **读笔记**　点「问这份」，跟着引用回到高亮的原文。接入在线模型后，不选资料也能直接和团子聊。
+- **练回忆**　点「用这份资料出题」，合上笔记作答。核对答案后，把还不熟的内容加入复习计划。
+- **排课程**　导入教务系统导出的 XLSX、CSV、TSV 或 HTML 课表，在浏览器里预览后保存。
+- **试分工**　和模拟同学小夏、阿远练习讨论，确认后把自己的任务加入计划。模拟回复由本地规则生成。
+
+### 给团子换件装扮
+
+完成一条新计划，去「伙伴衣橱」向右撕开盲盒。**5 个系列，50 款装扮，集齐前不重复。**
+
+![五个系列的团子，分别戴着林间鹿角冠、喷泉蓝鲸、迷你飞碟、烛光蛋糕和毕业帽](docs/media/wardrobe.svg)
+
+<details>
+<summary>看团子试戴迷你飞碟</summary>
+
+<p align="center">
+  <img src="docs/media/companion.gif" width="340" alt="向右撕开盲盒封条，给团子试戴迷你飞碟">
+</p>
+
+也可以用自己的图片裁出伙伴形象，图案保存在当前浏览器中。
+
+</details>
+
+<a name="run"></a>
+
+## <img src="docs/media/start.svg" width="30" height="30" align="absmiddle" alt=""> 本机运行
+
+使用 **Node.js 24.x**（至少 24.14.0）。本地模式无需 API 密钥，也不用安装 npm 依赖。
 
 ```sh
 git clone https://github.com/shijinkun/Trace-Learning.git
@@ -26,30 +66,19 @@ cd Trace-Learning
 node src/server.js
 ```
 
-打开 [http://127.0.0.1:5181/](http://127.0.0.1:5181/)。想试复盘，可以自己用普通窗口和隐私窗口分别进入「学习小组 → 真人讨论」，创建并加入同一小组，分别发送并授权一句示例发言。[详细步骤与模型配置](docs/setup.md)
+打开 [伙伴主页](http://127.0.0.1:5181/)。要亲自体验复盘，用普通窗口和隐私窗口分别进入「学习小组 → 真人讨论」，自己操作两个身份，分别发送并授权一句示例发言。[跟着示例操作](docs/setup.md)
 
-## 一个人学习时
+<details>
+<summary>在线模型、数据保存和测试</summary>
 
-| 想做什么 | 可以怎么试 |
-| --- | --- |
-| 把概念讲清楚 | 在「学习资料」里点「问这份」，对照引用的笔记原文。接入在线模型后也可以直接聊天，无需先选资料。 |
-| 发现记忆盲点 | 先在「主动复习」里凭记忆作答，再回到笔记核对。 |
-| 练习小组分工 | 在「模拟练习」里和小夏、阿远讨论，确认后把自己的任务加入计划。模拟同学的回复由本地规则生成。 |
-| 安排一周 | 导入教务系统导出的 XLSX、CSV、TSV 或 HTML 课表，在浏览器里预览后再保存。 |
-| 定制学习伙伴 | 从自己的图片裁出伙伴形象，给它换上盲盒里的装扮。共 5 个系列、50 件装扮。 |
+- **在线问答**　按[配置指南](docs/setup.md)接入 DeepSeek 或书生端砚。请在本机副本中填写个人密钥，保留仓库中的空白模板。在线请求可能发送问题、相关笔记片段或获授权的讨论内容，并消耗个人额度。
+- **数据保存**　个人学习记录默认保存在 `data/trace.sqlite3`。好友关系和真人讨论仅保存在服务进程内，重启即清空。每个会话最多保留 80 条消息，最长 24 小时。
+- **开发测试**　原生 JavaScript 前端、Node.js 服务端和 SQLite。运行 `npm test` 执行测试。可从[代码与数据流](docs/architecture.md)了解各模块。
 
-<p align="center">
-  <img src="docs/media/companion.gif" width="340" alt="撕开盲盒，给团子试戴迷你飞碟">
-</p>
+</details>
 
-## 本地数据与开发
+---
 
-- 原生 JavaScript 前端、Node.js 服务端和 SQLite。运行 `npm test` 执行测试。
-- 个人学习记录默认保存在 `data/trace.sqlite3`，伙伴图案保存在浏览器中。好友和真人讨论只保存在服务进程内，重启即清空。每个会话最多保留 80 条消息，最长 24 小时。
-- 如需在线问答，请参照 [DeepSeek 和书生端砚配置](docs/setup.md)。请在本机副本中填写自己的密钥，保留仓库中的空白模板。在线请求可能发送问题、相关笔记片段或获授权的讨论内容，并消耗个人额度。
+**源码公开，仅限个人非商业自用。** 允许在仅本人可访问的环境中学习、运行和私下修改。禁止商用、再分发原版或修改版，以及为他人搭建或提供服务，免费也不例外。
 
-## 使用许可
-
-**源码公开，仅限个人非商业自用。** 允许在仅本人可访问的环境中学习、运行和私下修改。禁止商用、再分发原版或修改版，以及为他人搭建或提供服务，免费也不例外。欢迎分享原仓库链接。
-
-详见 [个人非商业自用许可协议](LICENSE) 与 [第三方声明](THIRD_PARTY_NOTICES.md)。[GitHub 服务条款](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users)允许的站内查看和 Fork 权利保留。
+[个人自用许可](LICENSE) · [第三方声明](THIRD_PARTY_NOTICES.md) · 保留 [GitHub 服务条款](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users)允许的站内查看和 Fork 权利。

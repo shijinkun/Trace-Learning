@@ -1,0 +1,506 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="294" viewBox="0 0 1280 294" role="img" aria-labelledby="title">
+ <title id="title">团子的五套装扮 · Tuanzi’s five collections</title>
+ <defs>
+  <g id="tuanzi">
+  <defs>
+    <path id="body-outline" d="M120 32a84 84 0 1 1 0 168a84 84 0 1 1 0-168Z"/>
+    <clipPath id="body-cut">
+  <use href="#body-outline"/>
+  </clipPath>
+    <radialGradient id="pearl" cx=".32" cy=".18" r=".89">
+      <stop stop-color="#fff"/>
+      <stop offset=".19" stop-color="#effdff"/>
+      <stop offset=".44" stop-color="#c6f2ff"/>
+      <stop offset=".7" stop-color="#9dd4ff"/>
+      <stop offset=".88" stop-color="#909cf6"/>
+      <stop offset="1" stop-color="#c7c6ff"/>
+    </radialGradient>
+    <radialGradient id="edge-light" cx=".5" cy=".51" r=".55">
+      <stop offset=".65" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".83" stop-color="#91a9ff" stop-opacity=".08"/>
+      <stop offset=".94" stop-color="#dcf9ff" stop-opacity=".59"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".94"/>
+    </radialGradient>
+    <linearGradient id="rim" x1=".23" y1="0" x2=".8" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".27" stop-color="#fff" stop-opacity=".53"/>
+      <stop offset=".56" stop-color="#7da9ec" stop-opacity=".5"/>
+      <stop offset=".8" stop-color="#b0aaff"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="glaze" x1=".35" y1=".05" x2=".55" y2=".98">
+      <stop stop-color="white" stop-opacity=".92"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="light-band" x2="1" y2=".3">
+      <stop stop-color="#cdffff" stop-opacity="0"/>
+      <stop offset=".26" stop-color="#cfffff" stop-opacity=".95"/>
+      <stop offset=".67" stop-color="#fff"/>
+      <stop offset="1" stop-color="#ffdfff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="aqua">
+      <stop stop-color="#6ffffa"/>
+      <stop offset="1" stop-color="#72fff6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violet">
+      <stop stop-color="#dfbcff"/>
+      <stop offset="1" stop-color="#c1a0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="veil">
+      <stop stop-color="#fff" stop-opacity=".68"/>
+      <stop offset=".57" stop-color="#f2faff" stop-opacity=".56"/>
+      <stop offset="1" stop-color="#ecfaff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="limb" cx=".34" cy=".17" r=".91">
+      <stop stop-color="#fff"/>
+      <stop offset=".4" stop-color="#ddf9ff"/>
+      <stop offset=".73" stop-color="#9fd5ff"/>
+      <stop offset=".9" stop-color="#a2aefa"/>
+      <stop offset="1" stop-color="#e0dfff"/>
+    </radialGradient>
+    <radialGradient id="ground">
+      <stop stop-color="#5055a2" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#687ddd" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cheek">
+      <stop stop-color="#ff8caa" stop-opacity=".9"/>
+      <stop offset=".56" stop-color="#ffa4b9" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#ffb8c8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="eye" x2=".16" y2="1">
+      <stop stop-color="#323553"/>
+      <stop offset=".28" stop-color="#11152c"/>
+      <stop offset=".65" stop-color="#151c34"/>
+      <stop offset="1" stop-color="#52689c"/>
+    </linearGradient>
+    <path id="star" d="M0-9Q1-1 8 0Q1 1 0 9Q-1 1-8 0Q-1-1 0-9Z"/>
+    <g id="foot">
+      <path d="M63 201C63 184 80 176 94 183C105 189 111 203 104 210C97 218 65 217 63 201Z" fill="url(#limb)" stroke="#849bdd" stroke-width="1.7"/>
+      <path d="M70 201Q72 209 87 210" fill="none" stroke="#fff" stroke-opacity=".72" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <g id="hand">
+      <path d="M52 122C42 118 29 123 22 134C15 145 18 155 28 158C40 162 55 151 59 137C61 131 58 125 52 122Z" fill="url(#limb)" stroke="#839de2" stroke-width="1.65"/>
+      <path d="M27 139Q32 130 42 128" stroke="#fff" stroke-width="4.5" stroke-linecap="round" fill="none" opacity=".91"/>
+    </g>
+    <g id="iris">
+      <ellipse rx="12.3" ry="15" fill="#fffeff" opacity=".88"/>
+      <ellipse rx="10.8" ry="13.5" fill="url(#eye)" stroke="#24243d" stroke-width="1.1"/>
+      <path d="M-6 8Q0 13 6 8Q0 7-6 8" fill="#9bdeff" opacity=".76"/>
+      <circle cx="-3.3" cy="-5.7" r="3.8" fill="#fff"/>
+      <circle cx="4.2" cy="1.2" r="1.7" fill="#fff"/>
+    </g>
+  </defs>
+  <g class="figure">
+    <use href="#foot"/>
+    <use href="#foot" transform="translate(240 0) scale(-1 1)"/>
+    <use href="#body-outline" fill="url(#pearl)" stroke="#758ad7" stroke-width="3.6" stroke-opacity=".68"/>
+    <g clip-path="url(#body-cut)">
+      <ellipse cx="69" cy="160" rx="72" ry="74" fill="url(#aqua)" opacity=".67"/>
+      <ellipse cx="184" cy="110" rx="67" ry="86" fill="url(#violet)" opacity=".82"/>
+      <g class="finish">
+        <use href="#body-outline" fill="url(#edge-light)"/>
+        <path d="M38 126C57 181 140 218 202 132C185 209 61 222 38 126Z" fill="url(#light-band)" opacity=".52"/>
+        <path d="M53 87C78 26 144 25 181 70C148 56 87 100 53 87Z" fill="url(#glaze)" opacity=".78"/>
+      </g>
+      <ellipse class="veil" display="none" cx="120" cy="121" rx="87" ry="58" fill="url(#veil)"/>
+      <g fill="white">
+        <path d="M66 79Q73 63 90 57" stroke="white" stroke-width="6.8" stroke-linecap="round" fill="none" opacity=".96"/>
+        <circle cx="99" cy="54" r="2.8"/>
+        <use href="#star" x="166" y="77"/>
+        <circle cx="175" cy="84" r="2.1" opacity=".86"/>
+      </g>
+    </g>
+    <use href="#body-outline" fill="none" stroke="url(#rim)" stroke-width="2.2"/>
+    <g class="left-hand">
+  <use href="#hand"/>
+  </g>
+    <g class="right-hand">
+  <use href="#hand" transform="translate(240 0) scale(-1 1)"/>
+  </g>
+    <g class="face">
+      <ellipse cx="73" cy="134" rx="16" ry="10.6" fill="url(#cheek)"/>
+      <ellipse cx="167" cy="134" rx="16" ry="10.6" fill="url(#cheek)"/>
+      <path d="M69 136l2-4m3 4 2-4m88 4 2-4m3 4 2-4" fill="none" stroke="#ffecea" stroke-linecap="round" stroke-width="1.9"/>
+      <g class="eyes">
+        <use href="#iris" x="88" y="111"/>
+        <use href="#iris" x="152" y="111"/>
+      </g>
+      <g class="expression" fill="none" stroke="#242440" stroke-width="3.7" stroke-linecap="round">
+        <path class="sleep" display="none" d="M77 113q11 12 22 0m42 0q11 12 22 0"/>
+        <path class="smile" d="M111 127q9 12 18 0"/>
+        <path class="thinking" display="none" d="M117 129q3-4 7-1"/>
+        <g class="happy" display="none">
+          <path d="M110 125Q120 127 130 125C130 142 110 142 110 125Z" fill="#522b4e" stroke-width="2.4"/>
+          <path d="M114 132q6-4 12 0q-6 9-12 0" fill="#ff9ca8" stroke="none"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="spark" display="none" fill="#fff4bc" stroke="#d68635" stroke-width=".8">
+    <use href="#star" transform="translate(39 71) scale(1.2)"/>
+    <use href="#star" transform="translate(26 90) scale(.72)"/>
+    <use href="#star" transform="translate(202 56) scale(1.1)"/>
+  </g>
+</g>
+ <path id="four" d="M0-13C1.7-3.5 2.9-1.8 10 0Q1.8 1.5 0 13C-1.3 4.9-1.8 1.8-10 0Q-1.5-1.6 0-13Z"/>
+ <radialGradient id="shine" >
+  <stop offset="0" stop-color="#ffffff"/>
+  <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="shade" >
+  <stop offset="0" stop-color="#5758ad"/>
+  <stop offset="1" stop-color="#5758ad" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="p0" x1=".25" y1="0" x2=".8" y2="1">
+  <stop offset="0" stop-color="#effdfa"/>
+  <stop offset="1" stop-color="#c6f4e7"/>
+  </linearGradient>
+<linearGradient id="p1" x1=".25" y1="0" x2=".8" y2="1">
+  <stop offset="0" stop-color="#f0fcff"/>
+  <stop offset="1" stop-color="#b3e6ff"/>
+  </linearGradient>
+<linearGradient id="p2" x1=".25" y1="0" x2=".8" y2="1">
+  <stop offset="0" stop-color="#f6f5ff"/>
+  <stop offset="1" stop-color="#d8d1ff"/>
+  </linearGradient>
+<linearGradient id="p3" x1=".25" y1="0" x2=".8" y2="1">
+  <stop offset="0" stop-color="#fff6f9"/>
+  <stop offset="1" stop-color="#ffd7e9"/>
+  </linearGradient>
+<linearGradient id="p4" x1=".25" y1="0" x2=".8" y2="1">
+  <stop offset="0" stop-color="#fff9eb"/>
+  <stop offset="1" stop-color="#ffe4bb"/>
+  </linearGradient>
+ </defs>
+ <g transform="translate(0)">
+ <rect x="1" y="1" width="238" height="292" rx="27" fill="url(#p0)" stroke="#78daba" stroke-width="1.7" stroke-opacity=".64"/>
+ <rect x="5" y="5" width="230" height="284" rx="24" fill="none" stroke="#fff" opacity=".6" stroke-width="2"/>
+ <circle cx="120" cy="119" r="91" fill="none" stroke="#78daba" stroke-width="1" stroke-opacity=".37"/>
+ <ellipse fill="url(#shine)" cx="122" cy="111" rx="125" ry="125" opacity="0.91"/>
+  <g transform="translate(36 70) scale(1)" fill="#78daba">
+  <use href="#four"/>
+  </g>
+  <g transform="translate(196 176) scale(0.69)" fill="#ffffff">
+  <use href="#four"/>
+  </g>
+  <g transform="translate(201 45) scale(0.53)" fill="#78daba">
+  <use href="#four"/>
+  </g>
+ <circle cx="49" cy="51" r="2.7" fill="#78daba"/>
+ <ellipse fill="url(#shade)" cx="120" cy="218" rx="74" ry="11" opacity="0.32"/>
+ <g transform="translate(12 19) scale(.9)">
+  <use href="#tuanzi"/>
+  <defs>
+  <linearGradient id="item-0-gold" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#fff9c8"/>
+  <stop offset="0.5" stop-color="#ffd46f"/>
+  <stop offset="1" stop-color="#f29443"/>
+  </linearGradient>
+  <linearGradient id="item-0-cream" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#fffffe"/>
+  <stop offset="0.5" stop-color="#fff2d9"/>
+  <stop offset="1" stop-color="#eeb88b"/>
+  </linearGradient>
+  <linearGradient id="item-0-rose" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#fff0ec"/>
+  <stop offset="0.5" stop-color="#ffadcd"/>
+  <stop offset="1" stop-color="#e269a1"/>
+  </linearGradient>
+  <linearGradient id="item-0-mint" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#caffec"/>
+  <stop offset="0.5" stop-color="#63dfc1"/>
+  <stop offset="1" stop-color="#209caa"/>
+  </linearGradient>
+  <linearGradient id="item-0-leaf" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#e4ff92"/>
+  <stop offset="0.5" stop-color="#91db76"/>
+  <stop offset="1" stop-color="#3b9f75"/>
+  </linearGradient>
+  <linearGradient id="item-0-ice" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#fff"/>
+  <stop offset="0.5" stop-color="#e5f3ff"/>
+  <stop offset="1" stop-color="#9ab9ed"/>
+  </linearGradient>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+  <path d="M92 55Q76 47 64 34Q48 37 40 24Q37 15 47 21Q52 25 59 24Q52 5 61 8Q65 9 69 25L77 34Q72 13 83 15Q85 17 86 31L99 50Z" fill="url(#item-0-gold)" stroke="#aa6c41" stroke-width="1.8"/>
+  <path d="M73 68Q48 77 45 53Q60 49 73 68M94 50Q87 31 101 27Q107 38 94 50" fill="url(#item-0-leaf)" stroke="#398267" stroke-width="1.8"/>
+  <path d="M66 59L111 44" fill="none" stroke="#50875d" stroke-width="6"/>
+  <g transform="translate(77 57) rotate(12) scale(0.7)">
+  <path d="M-9-11C-10-28 10-28 9-11C25-18 31 2 14 5C28 17 10 31 0 15C-10 31-28 17-14 5C-31 2-25-18-9-11Z" fill="url(#item-0-rose)" stroke="#c17b69" stroke-width="1.8"/>
+  <circle cx="0" cy="0" r="8" fill="url(#item-0-gold)" stroke="#b26e40" stroke-width="1.6"/>
+  <circle cx="-2.4" cy="-2.88" r="2.48" fill="#fff" stroke="none" stroke-width="1.6"/>
+  </g>
+  <circle cx="98" cy="46" r="6" fill="url(#item-0-ice)" stroke="#b26e40" stroke-width="1.6"/>
+  <circle cx="96.2" cy="43.84" r="1.8599999999999999" fill="#fff" stroke="none" stroke-width="1.6"/>
+  <g transform="translate(240 0) scale(-1 1)">
+  <path d="M92 55Q76 47 64 34Q48 37 40 24Q37 15 47 21Q52 25 59 24Q52 5 61 8Q65 9 69 25L77 34Q72 13 83 15Q85 17 86 31L99 50Z" fill="url(#item-0-gold)" stroke="#aa6c41" stroke-width="1.8"/>
+  <path d="M73 68Q48 77 45 53Q60 49 73 68M94 50Q87 31 101 27Q107 38 94 50" fill="url(#item-0-leaf)" stroke="#398267" stroke-width="1.8"/>
+  <path d="M66 59L111 44" fill="none" stroke="#50875d" stroke-width="6"/>
+  <g transform="translate(77 57) rotate(12) scale(0.7)">
+  <path d="M-9-11C-10-28 10-28 9-11C25-18 31 2 14 5C28 17 10 31 0 15C-10 31-28 17-14 5C-31 2-25-18-9-11Z" fill="url(#item-0-rose)" stroke="#c17b69" stroke-width="1.8"/>
+  <circle cx="0" cy="0" r="8" fill="url(#item-0-gold)" stroke="#b26e40" stroke-width="1.6"/>
+  <circle cx="-2.4" cy="-2.88" r="2.48" fill="#fff" stroke="none" stroke-width="1.6"/>
+  </g>
+  <circle cx="98" cy="46" r="6" fill="url(#item-0-ice)" stroke="#b26e40" stroke-width="1.6"/>
+  <circle cx="96.2" cy="43.84" r="1.8599999999999999" fill="#fff" stroke="none" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(120 39) rotate(12) scale(0.88)">
+  <path d="M-9-11C-10-28 10-28 9-11C25-18 31 2 14 5C28 17 10 31 0 15C-10 31-28 17-14 5C-31 2-25-18-9-11Z" fill="url(#item-0-cream)" stroke="#c17b69" stroke-width="1.8"/>
+  <circle cx="0" cy="0" r="8" fill="url(#item-0-gold)" stroke="#b26e40" stroke-width="1.6"/>
+  <circle cx="-2.4" cy="-2.88" r="2.48" fill="#fff" stroke="none" stroke-width="1.6"/>
+  </g>
+  <path d="M120 57Q135 73 120 77Q105 73 120 57" fill="url(#item-0-mint)" stroke="#b26e40" stroke-width="1.8"/>
+  <g transform="translate(119 69) rotate(0) scale(0.55)">
+  <path d="M0-8Q1-1 7 0Q1 1 0 8Q-1 1-7 0Q-1-1 0-8Z" fill="#fff" stroke="none" stroke-width="1.8"/>
+  </g>
+  </g>
+  </g>
+ <path fill="#155657" transform="translate(62 261)" d="M1.3 -13.8H26.7V-11.1H1.3ZM8.5 -5.4H19.5V-3.1H8.5ZM8.5 -1.4H19.5V1.3H8.5ZM3.8 -17.8H24.3V-15.3H3.8ZM2.8 -21.8H25.2V-19.2H2.8ZM6.2 -9.6H21.8V2.3H18.3V-7H9.5V2.4H6.2ZM11.9 -23.8 15.3 -23.4Q14.9 -20.6 14.1 -17.8Q13.2 -15.1 11.8 -12.5Q10.3 -10 8.1 -7.9Q6 -5.7 2.9 -4Q2.7 -4.4 2.4 -4.9Q2 -5.5 1.6 -5.9Q1.1 -6.4 0.7 -6.6Q3.6 -8.1 5.6 -10Q7.6 -11.9 8.9 -14.2Q10.2 -16.4 10.9 -18.8Q11.6 -21.3 11.9 -23.8ZM19.5 -13.1Q20.2 -11.7 21.5 -10.5Q22.7 -9.3 24.2 -8.3Q25.7 -7.4 27.3 -6.8Q27 -6.5 26.6 -6Q26.1 -5.5 25.8 -5Q25.4 -4.5 25.1 -4.1Q23.4 -4.9 21.9 -6.1Q20.3 -7.3 19 -8.9Q17.7 -10.4 16.7 -12.1ZM33.9 -15.3V-13.1H41V-15.3ZM33.9 -19.9V-17.7H41V-19.9ZM31.3 -22.4H43.7V-10.5H31.3ZM31.3 -8.1H43.7V-5.3H31.3ZM30.4 -1.5Q32.1 -1.7 34.4 -1.9Q36.6 -2.1 39.1 -2.4Q41.7 -2.7 44.2 -3L44.3 -0.2Q41.9 0.2 39.5 0.5Q37 0.8 34.8 1.1Q32.6 1.4 30.7 1.6ZM44.6 -22.4H54.3V-19.6H44.6ZM44.3 -13.3H54.8V-10.2H44.3ZM52.9 -22.4H53.7L54.4 -22.6L56.4 -21.2Q55.7 -20 54.7 -18.8Q53.8 -17.6 52.7 -16.6Q51.7 -15.5 50.6 -14.7Q50.3 -15.1 49.7 -15.7Q49.2 -16.2 48.8 -16.5Q49.6 -17.2 50.4 -18.1Q51.2 -19.1 51.9 -20.1Q52.5 -21 52.9 -21.8ZM45.1 -16.4 47.1 -18.4Q48.4 -17.9 49.7 -17.1Q51 -16.3 52.2 -15.5Q53.4 -14.7 54.2 -14.1L52.2 -11.8Q51.4 -12.6 50.2 -13.4Q49 -14.2 47.7 -15Q46.4 -15.9 45.1 -16.4ZM53.8 -13.3H54.2L54.7 -13.4L56.9 -12.9Q56.5 -11 56 -9.1Q55.4 -7.1 54.9 -5.8L52.3 -6.4Q52.6 -7.2 52.9 -8.3Q53.1 -9.4 53.4 -10.6Q53.6 -11.7 53.8 -12.8ZM48.1 -11.8H51.3V-1Q51.3 0.1 51 0.8Q50.7 1.5 49.9 1.9Q49.1 2.3 48 2.4Q46.9 2.5 45.3 2.5Q45.3 1.8 45 0.9Q44.7 -0 44.4 -0.7Q45.4 -0.6 46.3 -0.6Q47.3 -0.6 47.6 -0.6Q47.9 -0.6 48 -0.7Q48.1 -0.8 48.1 -1.1ZM36.1 -21.5H38.8V-12.1H39V-1.6H35.9V-12.1H36.1ZM60.4 -11.5H85.6V-8.4H60.4ZM61.8 -20.7H84.5V-17.6H61.8ZM71.3 -23.8H74.7V2.5H71.3ZM79.6 -17.6 83 -16.6Q82.5 -15.7 82 -14.7Q81.4 -13.7 80.9 -12.9Q80.4 -12.1 79.9 -11.4L77.2 -12.3Q77.6 -13 78.1 -14Q78.5 -14.9 79 -15.8Q79.4 -16.8 79.6 -17.6ZM63.7 -16.5 66.6 -17.5Q67.1 -16.8 67.6 -15.9Q68.1 -15 68.4 -14.1Q68.8 -13.3 69 -12.6L65.9 -11.4Q65.8 -12.1 65.4 -12.9Q65.1 -13.8 64.7 -14.7Q64.2 -15.7 63.7 -16.5ZM70.8 -10.3 73.3 -9.2Q72.4 -7.6 71.1 -6Q69.8 -4.5 68.3 -3.1Q66.8 -1.7 65.2 -0.5Q63.6 0.6 62 1.4Q61.7 1 61.3 0.5Q60.9 0 60.5 -0.4Q60.1 -0.9 59.7 -1.2Q61.3 -1.9 62.9 -2.9Q64.5 -3.9 66 -5.1Q67.4 -6.3 68.7 -7.6Q69.9 -8.9 70.8 -10.3ZM75.4 -10.2Q76.2 -8.9 77.4 -7.6Q78.6 -6.2 80.1 -5Q81.5 -3.8 83.1 -2.9Q84.7 -1.9 86.3 -1.2Q86 -0.9 85.5 -0.4Q85.1 0.1 84.7 0.6Q84.3 1.1 84 1.5Q82.4 0.7 80.8 -0.5Q79.2 -1.6 77.8 -3Q76.3 -4.4 75 -6Q73.7 -7.5 72.8 -9.2ZM99.2 -15.2H113.3V-12.6H99.2ZM99.2 -11.1H113.3V-8.6H99.2ZM100.8 -1H111.7V1.5H100.8ZM97.3 -19.3H115.3V-16.8H97.3ZM98.8 -6.9H113.6V2.3H110.8V-4.4H101.5V2.4H98.8ZM103.6 -22.8 106.3 -23.8Q106.9 -23 107.5 -21.9Q108.1 -20.9 108.4 -20.1L105.6 -18.9Q105.3 -19.7 104.7 -20.8Q104.1 -21.9 103.6 -22.8ZM95.2 -23.6 98 -22.8Q97.2 -20.4 96.1 -18.1Q94.9 -15.7 93.6 -13.6Q92.3 -11.5 90.8 -9.9Q90.7 -10.3 90.4 -10.9Q90.1 -11.5 89.8 -12.1Q89.5 -12.7 89.2 -13Q90.4 -14.3 91.5 -16Q92.6 -17.7 93.6 -19.7Q94.5 -21.7 95.2 -23.6ZM93 -15.9 95.9 -18.8 95.9 -18.8V2.6H93Z"/>
+ </g>
+<g transform="translate(260)">
+ <rect x="1" y="1" width="238" height="292" rx="27" fill="url(#p1)" stroke="#6ab9f3" stroke-width="1.7" stroke-opacity=".64"/>
+ <rect x="5" y="5" width="230" height="284" rx="24" fill="none" stroke="#fff" opacity=".6" stroke-width="2"/>
+ <circle cx="120" cy="119" r="91" fill="none" stroke="#6ab9f3" stroke-width="1" stroke-opacity=".37"/>
+ <ellipse fill="url(#shine)" cx="122" cy="111" rx="125" ry="125" opacity="0.91"/>
+  <g transform="translate(36 70) scale(1)" fill="#6ab9f3">
+  <use href="#four"/>
+  </g>
+  <g transform="translate(196 176) scale(0.69)" fill="#ffffff">
+  <use href="#four"/>
+  </g>
+  <g transform="translate(201 45) scale(0.53)" fill="#6ab9f3">
+  <use href="#four"/>
+  </g>
+ <circle cx="49" cy="51" r="2.7" fill="#6ab9f3"/>
+ <ellipse fill="url(#shade)" cx="120" cy="218" rx="74" ry="11" opacity="0.32"/>
+ <g transform="translate(12 19) scale(.9)">
+  <use href="#tuanzi"/>
+  <defs>
+  <linearGradient id="item-1-mint" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#caffec"/>
+  <stop offset="0.5" stop-color="#63dfc1"/>
+  <stop offset="1" stop-color="#209caa"/>
+  </linearGradient>
+  <linearGradient id="item-1-ice" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#fff"/>
+  <stop offset="0.5" stop-color="#e5f3ff"/>
+  <stop offset="1" stop-color="#9ab9ed"/>
+  </linearGradient>
+  <linearGradient id="item-1-aqua" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#acffff"/>
+  <stop offset="0.5" stop-color="#4bcef5"/>
+  <stop offset="1" stop-color="#3371d4"/>
+  </linearGradient>
+  <linearGradient id="item-1-blue" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#93b8ff"/>
+  <stop offset="0.5" stop-color="#536dd5"/>
+  <stop offset="1" stop-color="#38377e"/>
+  </linearGradient>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+  <g transform="translate(119 45) rotate(0) scale(1)">
+  <path d="M-4-14Q-18-37-27-29Q-33-21-22-21Q-16-25-4-14M-4-14Q2-40 15-36Q23-31 16-25Q7-31-4-14" fill="url(#item-1-aqua)" stroke="#4b9dcf" stroke-width="1.8"/>
+  <path d="M27-2Q31-25 46-22Q50-13 39-9Q57-14 55-3Q50 7 27 7Z" fill="url(#item-1-mint)" stroke="#485380" stroke-width="1.8"/>
+  <path d="M-44 0C-41-25-6-29 14-11Q24-2 39-6Q30 24-21 18Q-47 17-44 0Z" fill="url(#item-1-aqua)" stroke="#485380" stroke-width="1.8"/>
+  <path d="M-42 7Q-8 14 29 3Q11 20-22 17Q-37 15-42 7" fill="url(#item-1-ice)" stroke="none" stroke-width="1.8"/>
+  <circle cx="-26" cy="-3" r="3.9" fill="#2c3f71" stroke="none" stroke-width="1.6"/>
+  <circle cx="-27" cy="-4" r="1.4" fill="#fff" stroke="none" stroke-width="1.6"/>
+  <ellipse cx="-10" cy="6" rx="8" ry="5" fill="url(#item-1-blue)" stroke="#485380" stroke-width="1.8"/>
+  <path d="M-17-15L-9-16" fill="none" stroke="#fff" stroke-width="2.4"/>
+  </g>
+  </g>
+  </g>
+ <path fill="#15508c" transform="translate(62 261)" d="M9 -10.2H26.2V-7.3H9ZM9 -22.4H26.1V-16.9H23.2V-19.7H11.8V-16.8H9ZM15.9 -13H19.1V2.2H15.9ZM20 -8.8Q20.8 -7.3 21.9 -5.9Q23 -4.5 24.3 -3.4Q25.7 -2.2 27.1 -1.5Q26.7 -1.2 26.3 -0.7Q25.9 -0.3 25.5 0.2Q25.1 0.6 24.8 1Q23.4 0.1 22 -1.3Q20.7 -2.8 19.5 -4.5Q18.4 -6.2 17.6 -7.9ZM15.2 -9.1 17.6 -8.3Q16.8 -6.3 15.5 -4.5Q14.2 -2.7 12.7 -1.2Q11.1 0.2 9.4 1.2Q9 0.6 8.4 -0.1Q7.8 -0.8 7.3 -1.2Q9 -2 10.5 -3.2Q12 -4.4 13.2 -5.9Q14.4 -7.5 15.2 -9.1ZM13.7 -18.4 16.6 -17.5Q15.9 -16.3 15 -15.1Q14 -13.9 12.9 -12.9Q11.9 -11.9 10.8 -11.1Q10.6 -11.4 10.2 -11.8Q9.8 -12.2 9.4 -12.7Q9 -13.1 8.6 -13.3Q10.1 -14.2 11.5 -15.6Q12.9 -17 13.7 -18.4ZM18.2 -17.1 20.5 -18.6Q21.5 -17.8 22.5 -16.8Q23.5 -15.7 24.4 -14.7Q25.3 -13.7 25.9 -12.9L23.4 -11.2Q22.9 -12 22.1 -13Q21.2 -14.1 20.2 -15.2Q19.2 -16.3 18.2 -17.1ZM1.9 -21 3.6 -23.5Q4.3 -23.2 5.2 -22.7Q6.1 -22.2 6.9 -21.8Q7.7 -21.3 8.3 -20.9L6.6 -18.2Q6.1 -18.6 5.3 -19.1Q4.5 -19.6 3.6 -20.1Q2.7 -20.6 1.9 -21ZM0.8 -13.5 2.3 -15.9Q3.1 -15.5 4 -15Q5 -14.5 5.9 -14Q6.7 -13.4 7.3 -13L5.7 -10.3Q5.2 -10.8 4.4 -11.3Q3.5 -11.9 2.6 -12.5Q1.6 -13 0.8 -13.5ZM1.3 -0.1Q1.9 -1.2 2.7 -2.6Q3.5 -4.1 4.3 -5.7Q5.1 -7.3 5.8 -9L7.9 -6.8Q7.3 -5.3 6.6 -3.8Q5.9 -2.2 5.1 -0.7Q4.4 0.7 3.7 2.1ZM41.1 -16.1H44Q43.9 -14.3 43.6 -12.3Q43.4 -10.4 43.1 -8.5Q42.9 -6.5 42.6 -4.8Q42.4 -3.1 42.2 -1.7H39.1Q39.4 -3.1 39.7 -4.9Q39.9 -6.6 40.2 -8.6Q40.5 -10.5 40.7 -12.4Q40.9 -14.4 41.1 -16.1ZM45.3 -12.7 46.9 -13.8Q47.7 -13.2 48.5 -12.4Q49.3 -11.7 49.7 -11.1L48 -9.9Q47.6 -10.5 46.8 -11.3Q46 -12.1 45.3 -12.7ZM44.5 -6.9 46.3 -8Q47.1 -7.4 48 -6.6Q48.9 -5.8 49.4 -5.1L47.6 -3.9Q47.1 -4.5 46.2 -5.4Q45.4 -6.2 44.5 -6.9ZM41.5 -20.9H56V-18H41.5ZM42.3 -16.1H52.8V-13.3H42.3ZM37.6 -10.5H56.7V-7.6H37.6ZM40.7 -4.5H56V-1.7H40.7ZM41.6 -23.8 44.7 -23Q44.1 -21.2 43.3 -19.5Q42.5 -17.8 41.6 -16.3Q40.7 -14.8 39.8 -13.6Q39.5 -13.9 39 -14.2Q38.5 -14.6 38 -14.9Q37.4 -15.2 37.1 -15.4Q38 -16.4 38.9 -17.8Q39.7 -19.1 40.4 -20.7Q41.1 -22.2 41.6 -23.8ZM51.9 -16.1H54.9Q54.9 -16.1 54.9 -15.8Q54.9 -15.5 54.9 -15.2Q54.9 -14.9 54.9 -14.7Q54.7 -10.7 54.5 -8Q54.4 -5.2 54.1 -3.4Q53.9 -1.6 53.7 -0.6Q53.4 0.4 53 0.9Q52.6 1.6 52 1.8Q51.5 2.1 50.8 2.2Q50.2 2.3 49.2 2.3Q48.3 2.3 47.3 2.2Q47.2 1.6 47 0.9Q46.8 0.1 46.5 -0.4Q47.4 -0.3 48.2 -0.3Q49 -0.3 49.4 -0.3Q49.7 -0.3 50 -0.4Q50.2 -0.5 50.4 -0.7Q50.7 -1.1 50.9 -2Q51.1 -2.9 51.3 -4.6Q51.5 -6.4 51.7 -9Q51.8 -11.7 51.9 -15.5ZM32.1 -21.2 33.9 -23.3Q34.7 -23 35.6 -22.4Q36.5 -21.9 37.4 -21.4Q38.3 -20.9 38.8 -20.4L36.9 -18Q36.4 -18.5 35.6 -19.1Q34.8 -19.6 33.8 -20.2Q32.9 -20.7 32.1 -21.2ZM30.5 -13.2 32.2 -15.3Q33 -15 33.9 -14.5Q34.8 -14 35.6 -13.5Q36.4 -13 36.9 -12.5L35.1 -10.1Q34.6 -10.6 33.8 -11.1Q33.1 -11.7 32.2 -12.2Q31.3 -12.8 30.5 -13.2ZM31.3 0.3Q31.8 -0.8 32.5 -2.3Q33.2 -3.8 33.9 -5.5Q34.6 -7.1 35.2 -8.8L37.6 -7Q37.1 -5.5 36.5 -4Q35.9 -2.4 35.3 -0.9Q34.7 0.6 34.1 2ZM60.9 -9.4H85.9V-6.4H60.9ZM76.6 -11.8H79.9V-1.3Q79.9 -0.1 79.6 0.6Q79.2 1.4 78.3 1.8Q77.4 2.1 76.1 2.2Q74.8 2.3 73 2.3Q72.9 1.6 72.6 0.6Q72.2 -0.3 71.9 -1Q72.7 -0.9 73.6 -0.9Q74.4 -0.9 75 -0.9Q75.7 -0.9 75.9 -0.9Q76.6 -0.9 76.6 -1.4ZM65.4 -5.4 67.8 -6.9Q69 -5.9 70.1 -4.6Q71.2 -3.4 71.8 -2.4L69.2 -0.6Q68.8 -1.3 68.2 -2.1Q67.6 -3 66.8 -3.8Q66.1 -4.7 65.4 -5.4ZM63.4 -22.6H82.2V-11.5H63.3V-13.9H78.9V-20.2H63.4ZM64.4 -18.4H80.6V-15.9H64.4ZM100.7 -13.5H104.2V0.1H100.7ZM93 -14.9H112V-11.9H93ZM93.9 -8.7H111.2V-5.7H93.9ZM90.5 -1.3H114.5V1.7H90.5ZM105.6 -4.6 107.9 -6.1Q108.5 -5.6 109.2 -4.9Q110 -4.2 110.6 -3.6Q111.3 -2.9 111.8 -2.4L109.3 -0.6Q108.9 -1.1 108.3 -1.8Q107.7 -2.5 106.9 -3.2Q106.2 -4 105.6 -4.6ZM90.6 -20.6H114.4V-14H111.1V-17.5H93.8V-14H90.6ZM100.1 -23.3 103.3 -24.1Q103.8 -23.1 104.3 -22Q104.8 -20.8 105 -20L101.6 -19.2Q101.5 -19.7 101.2 -20.4Q101 -21.2 100.7 -21.9Q100.4 -22.7 100.1 -23.3Z"/>
+ </g>
+<g transform="translate(520)">
+ <rect x="1" y="1" width="238" height="292" rx="27" fill="url(#p2)" stroke="#a299ff" stroke-width="1.7" stroke-opacity=".64"/>
+ <rect x="5" y="5" width="230" height="284" rx="24" fill="none" stroke="#fff" opacity=".6" stroke-width="2"/>
+ <circle cx="120" cy="119" r="91" fill="none" stroke="#a299ff" stroke-width="1" stroke-opacity=".37"/>
+ <ellipse fill="url(#shine)" cx="122" cy="111" rx="125" ry="125" opacity="0.91"/>
+  <g transform="translate(36 70) scale(1)" fill="#a299ff">
+  <use href="#four"/>
+  </g>
+  <g transform="translate(196 176) scale(0.69)" fill="#ffffff">
+  <use href="#four"/>
+  </g>
+  <g transform="translate(201 45) scale(0.53)" fill="#a299ff">
+  <use href="#four"/>
+  </g>
+ <circle cx="49" cy="51" r="2.7" fill="#a299ff"/>
+ <ellipse fill="url(#shade)" cx="120" cy="218" rx="74" ry="11" opacity="0.32"/>
+ <g transform="translate(12 19) scale(.9)">
+  <use href="#tuanzi"/>
+  <defs>
+  <linearGradient id="item-2-gold" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#fff9c8"/>
+  <stop offset="0.5" stop-color="#ffd46f"/>
+  <stop offset="1" stop-color="#f29443"/>
+  </linearGradient>
+  <linearGradient id="item-2-mint" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#caffec"/>
+  <stop offset="0.5" stop-color="#63dfc1"/>
+  <stop offset="1" stop-color="#209caa"/>
+  </linearGradient>
+  <linearGradient id="item-2-aqua" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#acffff"/>
+  <stop offset="0.5" stop-color="#4bcef5"/>
+  <stop offset="1" stop-color="#3371d4"/>
+  </linearGradient>
+  <linearGradient id="item-2-iris" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#efdcff"/>
+  <stop offset="0.5" stop-color="#b688fb"/>
+  <stop offset="1" stop-color="#784cc5"/>
+  </linearGradient>
+  <linearGradient id="item-2-night" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#636894"/>
+  <stop offset="0.5" stop-color="#363763"/>
+  <stop offset="1" stop-color="#161936"/>
+  </linearGradient>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+  <g transform="translate(120 37) rotate(-5) scale(1)">
+  <path d="M-17 1L-35 36H35L17 1Z" fill="#8cffcf85" stroke="none" stroke-width="1.8"/>
+  <ellipse cx="0" cy="2" rx="39" ry="14" fill="url(#item-2-night)" stroke="#485380" stroke-width="1.8"/>
+  <path d="M-25-1Q-23-29 0-29Q23-29 25-1" fill="url(#item-2-aqua)" stroke="#485380" stroke-width="1.8"/>
+  <path d="M-15-12Q-12-21-4-22" fill="none" stroke="#fff" stroke-width="3"/>
+  <ellipse cx="0" cy="0" rx="46" ry="10" fill="url(#item-2-iris)" stroke="#485380" stroke-width="1.8"/>
+  <circle cx="-34" cy="2" r="3.8" fill="url(#item-2-gold)" stroke="#485380" stroke-width="1.6"/>
+  <circle cx="-35.14" cy="0.6320000000000001" r="1.178" fill="#fff" stroke="none" stroke-width="1.6"/>
+  <circle cx="-17" cy="3" r="3.8" fill="url(#item-2-mint)" stroke="#485380" stroke-width="1.6"/>
+  <circle cx="-18.14" cy="1.6320000000000001" r="1.178" fill="#fff" stroke="none" stroke-width="1.6"/>
+  <circle cx="0" cy="4" r="3.8" fill="url(#item-2-gold)" stroke="#485380" stroke-width="1.6"/>
+  <circle cx="-1.14" cy="2.632" r="1.178" fill="#fff" stroke="none" stroke-width="1.6"/>
+  <circle cx="17" cy="3" r="3.8" fill="url(#item-2-mint)" stroke="#485380" stroke-width="1.6"/>
+  <circle cx="15.86" cy="1.6320000000000001" r="1.178" fill="#fff" stroke="none" stroke-width="1.6"/>
+  <circle cx="34" cy="2" r="3.8" fill="url(#item-2-gold)" stroke="#485380" stroke-width="1.6"/>
+  <circle cx="32.86" cy="0.6320000000000001" r="1.178" fill="#fff" stroke="none" stroke-width="1.6"/>
+  <g transform="translate(27 23) rotate(0) scale(0.85)">
+  <path d="M0-8Q1-1 7 0Q1 1 0 8Q-1 1-7 0Q-1-1 0-8Z" fill="#fff9a5" stroke="none" stroke-width="1.8"/>
+  </g>
+  </g>
+  </g>
+  </g>
+ <path fill="#493d91" transform="translate(62 261)" d="M5.1 -5.6H23.4V-3.1H5.1ZM5.8 -10.1H24.6V-7.4H5.8ZM1.7 -1H26.4V1.8H1.7ZM12.4 -11.8H15.8V0.9H12.4ZM7.6 -16.4V-14.8H20.2V-16.4ZM7.6 -20.3V-18.7H20.2V-20.3ZM4.4 -22.7H23.6V-12.4H4.4ZM5.9 -12.6 9 -11.7Q8.4 -10.3 7.5 -9Q6.7 -7.7 5.7 -6.6Q4.7 -5.4 3.7 -4.5Q3.4 -4.8 3 -5.2Q2.5 -5.6 2 -5.9Q1.5 -6.3 1.1 -6.5Q2.5 -7.6 3.8 -9.3Q5.1 -10.9 5.9 -12.6ZM31.4 -22.6H38.5V-19.8H34.5V2.4H31.4ZM37.7 -22.6H38.3L38.8 -22.7L41.1 -21.5Q40.5 -19.8 39.8 -17.8Q39.1 -15.8 38.5 -14.2Q39.8 -12.5 40.3 -11Q40.7 -9.6 40.7 -8.3Q40.7 -7 40.4 -6.1Q40.1 -5.2 39.4 -4.7Q39 -4.4 38.6 -4.3Q38.1 -4.1 37.7 -4.1Q37.2 -4 36.7 -4Q36.2 -4 35.7 -4Q35.7 -4.6 35.5 -5.4Q35.3 -6.2 34.9 -6.7Q35.3 -6.7 35.7 -6.7Q36 -6.7 36.3 -6.7Q36.8 -6.7 37.1 -6.9Q37.4 -7.1 37.5 -7.6Q37.6 -8 37.6 -8.7Q37.6 -9.7 37.2 -11Q36.8 -12.4 35.5 -13.9Q35.8 -14.8 36.1 -15.9Q36.5 -17 36.8 -18.1Q37.1 -19.2 37.3 -20.1Q37.6 -21.1 37.7 -21.7ZM42.5 -22H54.9V-19H42.5ZM41.3 -15.3H56.4V-12.3H41.3ZM46.8 -13.8H50.1V-1.2Q50.1 -0 49.8 0.7Q49.6 1.4 48.8 1.8Q48 2.2 47 2.3Q45.9 2.4 44.5 2.4Q44.4 1.7 44.2 0.8Q43.9 -0.2 43.6 -0.9Q44.5 -0.8 45.3 -0.8Q46 -0.8 46.3 -0.8Q46.6 -0.9 46.7 -0.9Q46.8 -1 46.8 -1.3ZM51.1 -8.9 53.8 -9.8Q54.4 -8.4 55 -6.8Q55.6 -5.2 56 -3.7Q56.5 -2.2 56.7 -1L53.8 0Q53.6 -1.1 53.2 -2.6Q52.8 -4.2 52.3 -5.8Q51.7 -7.4 51.1 -8.9ZM42.6 -9.6 45.4 -9Q45 -7.3 44.5 -5.7Q43.9 -4.1 43.2 -2.6Q42.5 -1.2 41.8 -0.1Q41.5 -0.3 41 -0.6Q40.6 -1 40.1 -1.3Q39.6 -1.6 39.3 -1.7Q40.4 -3.2 41.2 -5.3Q42.1 -7.5 42.6 -9.6ZM80.2 -12.4V-10.5H82.3V-12.4ZM75.7 -12.4V-10.5H77.8V-12.4ZM71.3 -12.4V-10.5H73.3V-12.4ZM68.6 -14.4H85.1V-8.5H68.6ZM68.1 -7.5H82.6V-5H68.1ZM81.5 -7.5H82.2L82.7 -7.6L84.7 -6.6Q83.6 -4.5 81.9 -3Q80.2 -1.5 78 -0.4Q75.8 0.7 73.3 1.4Q70.8 2.1 68.2 2.5Q68 2.1 67.8 1.6Q67.6 1.1 67.3 0.6Q67 0.1 66.7 -0.2Q69.2 -0.5 71.5 -1Q73.8 -1.6 75.7 -2.4Q77.7 -3.2 79.2 -4.4Q80.7 -5.6 81.5 -7.1ZM72.3 -6.3Q73.5 -4.7 75.6 -3.4Q77.7 -2.2 80.4 -1.4Q83.1 -0.6 86.2 -0.2Q85.9 0.1 85.5 0.6Q85.2 1.1 84.9 1.6Q84.6 2.1 84.3 2.5Q81 2 78.3 1Q75.5 -0 73.3 -1.6Q71.1 -3.2 69.5 -5.3ZM73.1 -18.3V-17.2H80.7V-18.3ZM73.1 -21.1V-20.1H80.7V-21.1ZM70.1 -23H83.9V-15.4H70.1ZM61.2 -21 63.1 -23.2Q64 -22.8 65 -22.2Q66 -21.6 66.9 -20.9Q67.8 -20.3 68.4 -19.8L66.4 -17.3Q65.9 -17.9 65 -18.5Q64.1 -19.2 63.1 -19.8Q62.1 -20.5 61.2 -21ZM59.8 -13.6 61.7 -15.8Q62.5 -15.3 63.5 -14.7Q64.5 -14.1 65.4 -13.5Q66.3 -12.9 66.8 -12.4L64.8 -9.9Q64.3 -10.4 63.4 -11.1Q62.6 -11.8 61.6 -12.4Q60.7 -13.1 59.8 -13.6ZM60.4 -0.1Q61.1 -1.2 62 -2.6Q62.8 -4 63.7 -5.6Q64.6 -7.1 65.3 -8.7L67.7 -6.6Q67.1 -5.2 66.3 -3.7Q65.5 -2.2 64.7 -0.8Q63.9 0.7 63.2 2ZM90.3 -21.2 92.1 -23.4Q92.8 -23.1 93.7 -22.6Q94.5 -22.1 95.3 -21.7Q96.1 -21.2 96.6 -20.8L94.7 -18.3Q94.2 -18.7 93.4 -19.2Q92.7 -19.7 91.8 -20.2Q91 -20.8 90.3 -21.2ZM89.3 -13.7 91.1 -16Q91.8 -15.7 92.7 -15.2Q93.5 -14.8 94.3 -14.3Q95.1 -13.9 95.6 -13.6L93.8 -11Q93.3 -11.4 92.5 -11.8Q91.7 -12.3 90.9 -12.8Q90 -13.3 89.3 -13.7ZM89.6 0.6Q90.1 -0.6 90.7 -2.1Q91.3 -3.6 91.9 -5.2Q92.5 -6.9 93.1 -8.6L95.6 -7Q95.2 -5.5 94.7 -3.9Q94.2 -2.3 93.6 -0.8Q93.1 0.8 92.5 2.1ZM107.3 -20.4H115.6V-17.4H107.3ZM106.9 -15.1H113.8V-12.4H106.9ZM105.7 -8.5H115.7V-5.6H105.7ZM107.3 -23.7 110.3 -23.2Q109.8 -20.4 109 -17.9Q108.1 -15.3 107 -13.6Q106.7 -13.9 106.2 -14.2Q105.7 -14.5 105.1 -14.7Q104.6 -15 104.2 -15.2Q105.4 -16.7 106.1 -19Q106.9 -21.3 107.3 -23.7ZM109.4 -10.9H112.3V-0.8Q112.3 0.3 112.1 0.9Q111.8 1.6 111.1 1.9Q110.4 2.3 109.3 2.4Q108.3 2.5 106.9 2.5Q106.8 1.8 106.6 1Q106.3 0.2 106 -0.5Q106.9 -0.4 107.8 -0.4Q108.6 -0.4 108.9 -0.4Q109.2 -0.4 109.3 -0.5Q109.4 -0.6 109.4 -0.8ZM112.6 -15.1H113.3L113.8 -15.3L115.7 -14Q114.8 -12.6 113.5 -11.3Q112.3 -10 111.1 -9Q110.8 -9.5 110.2 -10.1Q109.7 -10.6 109.4 -10.9Q110 -11.4 110.6 -12.1Q111.2 -12.7 111.7 -13.4Q112.3 -14.1 112.6 -14.6ZM95.7 -19.6H105.6V-16.6H95.7ZM98.9 -13.4H103.6V-10.5H98.9ZM102.4 -13.4H105.3Q105.3 -13.4 105.3 -13.2Q105.3 -12.9 105.3 -12.6Q105.3 -12.3 105.3 -12.2Q105.2 -8.9 105.1 -6.5Q105 -4.2 104.8 -2.7Q104.7 -1.1 104.5 -0.3Q104.3 0.6 104 1Q103.6 1.5 103.2 1.8Q102.7 2 102.2 2.1Q101.7 2.2 101 2.2Q100.3 2.2 99.4 2.2Q99.4 1.6 99.2 0.7Q99 -0.1 98.6 -0.7Q99.3 -0.6 99.8 -0.6Q100.4 -0.6 100.6 -0.6Q100.9 -0.6 101.1 -0.7Q101.3 -0.7 101.5 -1Q101.7 -1.3 101.9 -2.5Q102.1 -3.7 102.2 -6.2Q102.3 -8.7 102.4 -12.8ZM97.9 -17.4H100.8Q100.7 -14.6 100.6 -11.8Q100.4 -9 99.9 -6.4Q99.5 -3.8 98.6 -1.6Q97.7 0.7 96.2 2.4Q95.8 1.9 95.2 1.3Q94.6 0.7 94 0.3Q95.3 -1.2 96.1 -3.2Q96.9 -5.2 97.2 -7.5Q97.6 -9.9 97.7 -12.4Q97.8 -14.9 97.9 -17.4ZM98.1 -22.9 101 -24Q101.6 -23.2 102.2 -22.2Q102.8 -21.3 103.2 -20.5L100.1 -19.2Q99.8 -19.9 99.2 -21Q98.6 -22 98.1 -22.9Z"/>
+ </g>
+<g transform="translate(780)">
+ <rect x="1" y="1" width="238" height="292" rx="27" fill="url(#p3)" stroke="#f897b5" stroke-width="1.7" stroke-opacity=".64"/>
+ <rect x="5" y="5" width="230" height="284" rx="24" fill="none" stroke="#fff" opacity=".6" stroke-width="2"/>
+ <circle cx="120" cy="119" r="91" fill="none" stroke="#f897b5" stroke-width="1" stroke-opacity=".37"/>
+ <ellipse fill="url(#shine)" cx="122" cy="111" rx="125" ry="125" opacity="0.91"/>
+  <g transform="translate(36 70) scale(1)" fill="#f897b5">
+  <use href="#four"/>
+  </g>
+  <g transform="translate(196 176) scale(0.69)" fill="#ffffff">
+  <use href="#four"/>
+  </g>
+  <g transform="translate(201 45) scale(0.53)" fill="#f897b5">
+  <use href="#four"/>
+  </g>
+ <circle cx="49" cy="51" r="2.7" fill="#f897b5"/>
+ <ellipse fill="url(#shade)" cx="120" cy="218" rx="74" ry="11" opacity="0.32"/>
+ <g transform="translate(12 19) scale(.9)">
+  <use href="#tuanzi"/>
+  <defs>
+  <linearGradient id="item-3-gold" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#fff9c8"/>
+  <stop offset="0.5" stop-color="#ffd46f"/>
+  <stop offset="1" stop-color="#f29443"/>
+  </linearGradient>
+  <linearGradient id="item-3-cream" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#fffffe"/>
+  <stop offset="0.5" stop-color="#fff2d9"/>
+  <stop offset="1" stop-color="#eeb88b"/>
+  </linearGradient>
+  <linearGradient id="item-3-rose" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#fff0ec"/>
+  <stop offset="0.5" stop-color="#ffadcd"/>
+  <stop offset="1" stop-color="#e269a1"/>
+  </linearGradient>
+  <linearGradient id="item-3-aqua" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#acffff"/>
+  <stop offset="0.5" stop-color="#4bcef5"/>
+  <stop offset="1" stop-color="#3371d4"/>
+  </linearGradient>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="120" cy="56" rx="52" ry="8" fill="url(#item-3-cream)" stroke="#b26e40" stroke-width="1.8"/>
+  <rect x="79" y="26" width="82" height="30" rx="6" fill="url(#item-3-gold)" stroke="#b26e40" stroke-width="1.8"/>
+  <path d="M82 44H158" fill="none" stroke="#fff1cf" stroke-width="7"/>
+  <path d="M84 47H156" fill="none" stroke="#de5d76" stroke-width="3"/>
+  <path d="M78 30Q77 24 86 24H154Q163 24 162 30Q159 42 147 34Q137 44 125 34Q116 44 105 34Q96 42 90 34Q79 41 78 30Z" fill="url(#item-3-rose)" stroke="#b34b78" stroke-width="1.8"/>
+  <rect x="92" y="14" width="8" height="13" rx="2" fill="url(#item-3-aqua)" stroke="#485380" stroke-width="1.8"/>
+  <path d="M96 4q-10 10 0 10q8 0 0-10" fill="url(#item-3-gold)" stroke="#c07a31" stroke-width="1.3"/>
+  <rect x="116" y="14" width="8" height="13" rx="2" fill="url(#item-3-aqua)" stroke="#485380" stroke-width="1.8"/>
+  <path d="M120 4q-10 10 0 10q8 0 0-10" fill="url(#item-3-gold)" stroke="#c07a31" stroke-width="1.3"/>
+  <rect x="140" y="14" width="8" height="13" rx="2" fill="url(#item-3-aqua)" stroke="#485380" stroke-width="1.8"/>
+  <path d="M144 4q-10 10 0 10q8 0 0-10" fill="url(#item-3-gold)" stroke="#c07a31" stroke-width="1.3"/>
+  <g transform="translate(108 45) rotate(0) scale(0.72)">
+  <path d="M0-8Q1-1 7 0Q1 1 0 8Q-1 1-7 0Q-1-1 0-8Z" fill="#fff" stroke="none" stroke-width="1.8"/>
+  </g>
+  </g>
+  </g>
+ <path fill="#873a67" transform="translate(62 261)" d="M18.3 -18.1H21.1V-5.3H18.3ZM13.6 -13.2H24.3V-11.1H13.6ZM23.9 -13.5H27.1V-10.9H23.9ZM15.9 -0.9H24.9V1.6H15.9ZM12.7 -21.2H26.7V-18.5H12.7ZM11.2 -21.2H13.9V-12.2Q13.9 -10.6 13.8 -8.7Q13.7 -6.8 13.4 -4.8Q13.1 -2.8 12.5 -1Q11.8 0.9 10.8 2.4Q10.6 2.1 10.1 1.8Q9.7 1.5 9.2 1.2Q8.8 1 8.4 0.8Q9.3 -0.6 9.9 -2.2Q10.5 -3.9 10.7 -5.6Q11 -7.3 11.1 -9Q11.2 -10.8 11.2 -12.2ZM14.9 -16.8H25.9V-7.5H14.8V-9.7H23.2V-14.6H14.9ZM14.4 -5.9H25.9V2.4H23V-3.3H17.2V2.5H14.4ZM16.7 -23.3 19.8 -24Q20.3 -23.2 20.8 -22.3Q21.3 -21.4 21.5 -20.7L18.3 -19.8Q18.1 -20.5 17.7 -21.5Q17.2 -22.5 16.7 -23.3ZM4.3 -23.7H7V2.5H4.3ZM1 -14.2H10.2V-11.2H1ZM4.2 -13 6 -12.3Q5.6 -10.3 5.1 -8.2Q4.5 -6 3.7 -4.1Q2.9 -2.1 2 -0.9Q1.9 -1.3 1.7 -1.9Q1.4 -2.5 1.1 -3Q0.9 -3.6 0.6 -4Q1.4 -5 2.1 -6.6Q2.8 -8.1 3.3 -9.7Q3.9 -11.4 4.2 -13ZM7 -10.9Q7.2 -10.7 7.7 -10.1Q8.1 -9.6 8.7 -8.9Q9.2 -8.3 9.7 -7.7Q10.1 -7.2 10.3 -7L8.5 -4.4Q8.2 -4.9 7.8 -5.6Q7.4 -6.3 7 -7Q6.5 -7.8 6.1 -8.4Q5.7 -9.1 5.4 -9.5ZM0.9 -21.4 2.9 -21.9Q3.4 -20.4 3.7 -18.6Q4 -16.9 4.1 -15.6L1.9 -15.1Q1.9 -16 1.7 -17.1Q1.5 -18.1 1.3 -19.3Q1.1 -20.4 0.9 -21.4ZM8.4 -22.2 11 -21.6Q10.7 -20.5 10.3 -19.4Q9.9 -18.2 9.5 -17.1Q9.2 -16.1 8.8 -15.3L6.9 -15.8Q7.2 -16.7 7.5 -17.8Q7.8 -18.9 8 -20.1Q8.3 -21.2 8.4 -22.2ZM31 -9H56V-6.1H31ZM41.9 -21.4H45.3V2.5H41.9ZM41 -7.6 43.6 -6.4Q42.3 -4.7 40.5 -3.1Q38.7 -1.6 36.6 -0.3Q34.5 0.9 32.4 1.7Q32.1 1.3 31.7 0.8Q31.4 0.3 31 -0.2Q30.6 -0.6 30.2 -0.9Q31.8 -1.4 33.3 -2.1Q34.9 -2.8 36.3 -3.7Q37.7 -4.6 38.9 -5.6Q40.1 -6.5 41 -7.6ZM45.9 -7.8Q46.8 -6.8 48 -5.8Q49.2 -4.8 50.7 -3.9Q52.1 -3.1 53.7 -2.3Q55.3 -1.6 56.8 -1.2Q56.5 -0.9 56.1 -0.4Q55.7 0.1 55.3 0.6Q54.9 1.1 54.7 1.5Q53.1 0.9 51.5 0.1Q50 -0.8 48.5 -1.9Q47 -2.9 45.7 -4.2Q44.4 -5.4 43.4 -6.7ZM37.1 -15.4V-13.4H50V-15.4ZM37.1 -19.8V-17.9H50V-19.8ZM33.8 -22.5H53.4V-10.8H33.8ZM63.9 -8.8H82.1V-5.8H63.9ZM66.2 -5.1 69.4 -4.2Q68.5 -2.5 67 -0.9Q65.5 0.7 63.9 1.8Q63.6 1.5 63.2 1.1Q62.7 0.7 62.2 0.4Q61.6 0 61.3 -0.2Q62.8 -1.1 64.1 -2.4Q65.5 -3.7 66.2 -5.1ZM76.5 -3.7 79 -5.3Q80 -4.5 81.1 -3.6Q82.2 -2.7 83.2 -1.8Q84.2 -0.8 84.8 -0.1L82 1.7Q81.5 1 80.6 0Q79.7 -1 78.6 -1.9Q77.5 -2.9 76.5 -3.7ZM60.6 -21.3H85.5V-18.3H60.6ZM65.9 -23.8H69.2V-16H65.9ZM76.7 -23.8H80.1V-16H76.7ZM71.5 -11.8H74.8V-0.7Q74.8 0.5 74.5 1.1Q74.3 1.8 73.5 2.1Q72.7 2.4 71.6 2.5Q70.6 2.6 69.1 2.6Q69 1.9 68.8 1.1Q68.6 0.3 68.3 -0.3Q69.1 -0.3 69.9 -0.3Q70.7 -0.3 71 -0.3Q71.3 -0.3 71.4 -0.4Q71.5 -0.5 71.5 -0.7ZM74.3 -16.9Q75.2 -15.9 76.6 -15Q77.9 -14.1 79.5 -13.3Q81.1 -12.6 82.9 -11.9Q84.6 -11.3 86.3 -10.9Q86 -10.6 85.6 -10.1Q85.2 -9.6 84.8 -9.1Q84.4 -8.6 84.2 -8.2Q82.5 -8.7 80.7 -9.5Q79 -10.2 77.3 -11.2Q75.7 -12.2 74.2 -13.3Q72.8 -14.4 71.7 -15.6ZM72.3 -18.2 75.3 -17Q73.2 -13.8 69.6 -11.6Q66.1 -9.4 61.8 -8.1Q61.6 -8.4 61.2 -9Q60.9 -9.5 60.5 -10Q60.1 -10.5 59.8 -10.8Q62.5 -11.5 64.9 -12.6Q67.4 -13.7 69.3 -15.1Q71.2 -16.5 72.3 -18.2ZM91 -9.8H114.2V-6.7H91ZM96 -15.3H109.1V-12.3H96ZM105.4 -5.1 108.2 -6.5Q109.4 -5.4 110.6 -4.2Q111.8 -2.9 112.8 -1.6Q113.8 -0.3 114.5 0.7L111.6 2.5Q111 1.4 110 0.1Q109 -1.3 107.8 -2.6Q106.6 -4 105.4 -5.1ZM102.4 -23.9 105.3 -22.5Q102.9 -19.2 99.4 -16.5Q95.8 -13.8 91.6 -11.9Q91.4 -12.3 91 -12.9Q90.6 -13.4 90.1 -13.9Q89.7 -14.5 89.3 -14.8Q92 -15.8 94.5 -17.2Q97 -18.7 99 -20.4Q101.1 -22.1 102.4 -23.9ZM103.1 -22.5Q104 -21.6 105.4 -20.5Q106.8 -19.4 108.5 -18.4Q110.2 -17.4 112.1 -16.5Q113.9 -15.6 115.8 -15Q115.4 -14.7 115 -14.2Q114.6 -13.7 114.2 -13.2Q113.8 -12.6 113.5 -12.2Q111.7 -13 109.9 -14Q108.1 -15 106.4 -16.2Q104.7 -17.4 103.4 -18.6Q102 -19.8 101 -20.8ZM92.9 2Q92.9 1.6 92.7 1Q92.5 0.4 92.3 -0.2Q92.1 -0.8 91.9 -1.3Q92.4 -1.4 92.9 -1.8Q93.4 -2.1 94.1 -2.7Q94.4 -3 95.1 -3.6Q95.7 -4.2 96.5 -5.1Q97.3 -6 98.1 -7Q99 -8.1 99.7 -9.2L102.7 -7.1Q101.1 -5.1 99.1 -3.2Q97.2 -1.2 95.2 0.3V0.3Q95.2 0.3 94.8 0.5Q94.5 0.7 94.1 0.9Q93.6 1.2 93.3 1.4Q92.9 1.7 92.9 2ZM92.9 2 92.9 -0.6 95 -1.7 110.9 -2.7Q111 -2 111.2 -1.2Q111.4 -0.3 111.5 0.2Q107.7 0.5 104.9 0.7Q102.2 0.9 100.2 1Q98.3 1.2 97 1.3Q95.8 1.4 95 1.5Q94.2 1.6 93.8 1.7Q93.3 1.8 92.9 2Z"/>
+ </g>
+<g transform="translate(1040)">
+ <rect x="1" y="1" width="238" height="292" rx="27" fill="url(#p4)" stroke="#ffb680" stroke-width="1.7" stroke-opacity=".64"/>
+ <rect x="5" y="5" width="230" height="284" rx="24" fill="none" stroke="#fff" opacity=".6" stroke-width="2"/>
+ <circle cx="120" cy="119" r="91" fill="none" stroke="#ffb680" stroke-width="1" stroke-opacity=".37"/>
+ <ellipse fill="url(#shine)" cx="122" cy="111" rx="125" ry="125" opacity="0.91"/>
+  <g transform="translate(36 70) scale(1)" fill="#ffb680">
+  <use href="#four"/>
+  </g>
+  <g transform="translate(196 176) scale(0.69)" fill="#ffffff">
+  <use href="#four"/>
+  </g>
+  <g transform="translate(201 45) scale(0.53)" fill="#ffb680">
+  <use href="#four"/>
+  </g>
+ <circle cx="49" cy="51" r="2.7" fill="#ffb680"/>
+ <ellipse fill="url(#shade)" cx="120" cy="218" rx="74" ry="11" opacity="0.32"/>
+ <g transform="translate(12 19) scale(.9)">
+  <use href="#tuanzi"/>
+  <defs>
+  <linearGradient id="item-4-gold" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#fff9c8"/>
+  <stop offset="0.5" stop-color="#ffd46f"/>
+  <stop offset="1" stop-color="#f29443"/>
+  </linearGradient>
+  <linearGradient id="item-4-blue" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#93b8ff"/>
+  <stop offset="0.5" stop-color="#536dd5"/>
+  <stop offset="1" stop-color="#38377e"/>
+  </linearGradient>
+  <linearGradient id="item-4-night" x1=".14" y1=".04" x2=".6" y2="1">
+  <stop offset="0" stop-color="#636894"/>
+  <stop offset="0.5" stop-color="#363763"/>
+  <stop offset="1" stop-color="#161936"/>
+  </linearGradient>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+  <path d="M78 27V54Q120 69 162 54V27Z" fill="url(#item-4-night)" stroke="#485380" stroke-width="1.8"/>
+  <path d="M51 29L120 6 189 29 120 51Z" fill="url(#item-4-blue)" stroke="#262a51" stroke-width="2.5"/>
+  <path d="M68 29L120 45 165 31" fill="none" stroke="#879efb" stroke-width="2.4"/>
+  <path d="M120 28L176 36V59" fill="none" stroke="#ffcc64" stroke-width="3.5"/>
+  <circle cx="120" cy="28" r="5.4" fill="url(#item-4-gold)" stroke="#b26e40" stroke-width="1.6"/>
+  <circle cx="118.38" cy="26.056" r="1.6740000000000002" fill="#fff" stroke="none" stroke-width="1.6"/>
+  <circle cx="176" cy="59" r="6" fill="url(#item-4-gold)" stroke="#b26e40" stroke-width="1.6"/>
+  <circle cx="174.2" cy="56.84" r="1.8599999999999999" fill="#fff" stroke="none" stroke-width="1.6"/>
+  <path d="M174 63L165 82Q177 87 187 82L179 63Z" fill="url(#item-4-gold)" stroke="#b26e40" stroke-width="1.8"/>
+  <path d="M67 157L120 175 120 196 84 181Z" fill="url(#item-4-night)" stroke="#485380" stroke-width="1.8"/>
+  <path d="M77 165L114 180" fill="none" stroke="#ffcb69" stroke-width="3"/>
+  <g transform="translate(240 0) scale(-1 1)">
+  <path d="M67 157L120 175 120 196 84 181Z" fill="url(#item-4-night)" stroke="#485380" stroke-width="1.8"/>
+  <path d="M77 165L114 180" fill="none" stroke="#ffcb69" stroke-width="3"/>
+  </g>
+  <g transform="translate(120 183) rotate(0) scale(1.2)">
+  <path d="M-3-10Q0-19 3-10L5-6 12-5Q16-4 12 0L8 4 9 11Q9 15 5 13L0 10-5 13Q-9 15-9 11L-8 4-12 0Q-16-4-12-5L-5-6Z" fill="url(#item-4-gold)" stroke="#b26e40" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(119 181) rotate(0) scale(0.66)">
+  <path d="M0-8Q1-1 7 0Q1 1 0 8Q-1 1-7 0Q-1-1 0-8Z" fill="#fff" stroke="none" stroke-width="1.8"/>
+  </g>
+  </g>
+  </g>
+ <path fill="#7f432e" transform="translate(62 261)" d="M23.5 -11.5H26.8Q26.8 -11.5 26.8 -11.2Q26.8 -11 26.8 -10.7Q26.7 -10.4 26.7 -10.2Q26.5 -7.4 26.3 -5.5Q26 -3.7 25.7 -2.7Q25.4 -1.6 24.9 -1.2Q24.4 -0.6 23.7 -0.3Q23.1 -0.1 22.2 -0Q21.5 0 20.3 0Q19.1 0 17.8 -0Q17.7 -0.7 17.4 -1.6Q17.1 -2.5 16.7 -3.1Q18 -3 19.2 -2.9Q20.4 -2.9 20.9 -2.9Q21.4 -2.9 21.6 -3Q21.9 -3 22.2 -3.2Q22.5 -3.5 22.7 -4.4Q23 -5.3 23.2 -6.9Q23.4 -8.5 23.5 -11ZM10.9 -23.7H14.2V2.4H10.9ZM19.3 -21.1 21.2 -23.2Q22.1 -22.7 23.2 -22Q24.3 -21.3 25.3 -20.7Q26.3 -20 26.9 -19.4L25 -17Q24.4 -17.6 23.4 -18.3Q22.4 -19 21.4 -19.7Q20.3 -20.5 19.3 -21.1ZM1.6 -11.5H25.1V-8.5H1.6ZM3.2 -19H22.7V-9.4H19.5V-15.9H3.2ZM30.9 -7.1H56.2V-4.5H30.9ZM41.8 -9.2H45.1V2.5H41.8ZM41 -5.8 43.2 -4.8Q41.9 -3.3 40.1 -1.9Q38.3 -0.6 36.3 0.5Q34.3 1.6 32.3 2.2Q32.1 1.8 31.7 1.4Q31.4 0.9 31 0.5Q30.6 0 30.3 -0.3Q32.3 -0.8 34.3 -1.6Q36.3 -2.5 38.1 -3.5Q39.9 -4.6 41 -5.8ZM46 -5.8Q47.2 -4.6 48.9 -3.5Q50.6 -2.5 52.6 -1.7Q54.6 -0.9 56.7 -0.5Q56.2 -0 55.6 0.8Q55 1.6 54.6 2.2Q52.6 1.5 50.6 0.5Q48.6 -0.6 46.8 -1.9Q45.1 -3.3 43.9 -4.9ZM41.5 -23.8H44.8V-16.6H41.5ZM36.9 -12.3V-10.9H50V-12.3ZM36.9 -15.8V-14.5H50V-15.8ZM33.7 -18.1H53.3V-8.6H33.7ZM43.1 -22.1H54.8V-19.5H43.1ZM60.3 -12.9H85.8V-10.1H60.3ZM61.7 -21.4H84.3V-18.6H61.7ZM78.9 -11.5H82.2V-0.9Q82.2 0.3 81.9 1Q81.5 1.6 80.6 2Q79.7 2.3 78.3 2.4Q76.9 2.5 75.1 2.5Q75 1.8 74.6 1Q74.3 0.1 73.9 -0.5Q74.8 -0.5 75.7 -0.5Q76.6 -0.4 77.3 -0.4Q78 -0.4 78.2 -0.4Q78.6 -0.5 78.8 -0.6Q78.9 -0.7 78.9 -1ZM62.9 -8.3H66V1.2H62.9ZM65.4 -8.3H75V-0.6H65.4V-3H71.9V-5.8H65.4ZM71.4 -23.8H74.7Q74.6 -21.8 74.2 -20.3Q73.9 -18.7 73.2 -17.4Q72.5 -16.2 71.2 -15.3Q69.9 -14.4 67.9 -13.7Q65.8 -13.1 62.8 -12.7Q62.6 -13.3 62.2 -14Q61.7 -14.8 61.4 -15.2Q64 -15.5 65.8 -16Q67.5 -16.4 68.6 -17.1Q69.7 -17.8 70.3 -18.8Q70.8 -19.7 71.1 -20.9Q71.3 -22.2 71.4 -23.8ZM70.7 -16.9 73.1 -19Q74.5 -18.5 75.9 -18Q77.4 -17.5 78.9 -17Q80.3 -16.4 81.6 -15.9Q82.9 -15.4 84 -15L81.6 -12.7Q80.6 -13.2 79.3 -13.7Q78 -14.3 76.6 -14.9Q75.1 -15.4 73.6 -16Q72.1 -16.5 70.7 -16.9ZM95.9 -5.8H99.1V-1.9Q99.1 -1.3 99.4 -1.1Q99.7 -0.9 100.9 -0.9Q101.1 -0.9 101.7 -0.9Q102.4 -0.9 103.1 -0.9Q103.8 -0.9 104.5 -0.9Q105.1 -0.9 105.5 -0.9Q106.2 -0.9 106.5 -1.2Q106.8 -1.4 106.9 -2.1Q107.1 -2.7 107.2 -4.2Q107.5 -3.9 108 -3.7Q108.5 -3.5 109.1 -3.3Q109.6 -3.1 110 -3Q109.9 -1.1 109.4 0Q109 1.1 108.1 1.5Q107.3 1.9 105.7 1.9Q105.5 1.9 105 1.9Q104.5 1.9 103.8 1.9Q103.1 1.9 102.5 1.9Q101.8 1.9 101.3 1.9Q100.8 1.9 100.6 1.9Q98.7 1.9 97.7 1.6Q96.7 1.2 96.3 0.4Q95.9 -0.4 95.9 -1.8ZM99.9 -6.2 102.1 -7.9Q102.7 -7.4 103.4 -6.7Q104.2 -6 104.8 -5.4Q105.5 -4.7 105.9 -4.2L103.6 -2.2Q103.2 -2.8 102.6 -3.4Q102 -4.1 101.2 -4.9Q100.5 -5.6 99.9 -6.2ZM109.4 -5.4 112.2 -6.7Q112.8 -5.8 113.4 -4.8Q114.1 -3.8 114.7 -2.8Q115.3 -1.8 115.7 -1.1L112.7 0.4Q112.4 -0.3 111.8 -1.3Q111.2 -2.3 110.6 -3.4Q110 -4.5 109.4 -5.4ZM91.9 -6.3 94.7 -5.2Q94.5 -4.2 94.1 -3.1Q93.7 -2 93.3 -0.9Q92.8 0.1 92.3 0.9L89.4 -0.5Q89.9 -1.3 90.4 -2.2Q90.9 -3.2 91.3 -4.3Q91.6 -5.3 91.9 -6.3ZM89.9 -19.7H101.6V-17H89.9ZM94.6 -23.7H97.6V-6.9H94.6ZM94.5 -18 96.6 -17.2Q96.1 -15.5 95.2 -13.9Q94.4 -12.2 93.3 -10.8Q92.3 -9.4 91.2 -8.4Q90.9 -8.9 90.3 -9.6Q89.7 -10.3 89.2 -10.6Q90.3 -11.4 91.3 -12.6Q92.3 -13.8 93.1 -15.2Q93.9 -16.6 94.5 -18ZM97.4 -16Q97.8 -15.8 98.4 -15.4Q99.1 -14.9 99.8 -14.4Q100.6 -13.9 101.2 -13.4Q101.8 -13 102.1 -12.8L100.4 -10.2Q100 -10.7 99.4 -11.2Q98.8 -11.8 98.1 -12.4Q97.4 -13 96.8 -13.6Q96.2 -14.1 95.8 -14.5ZM105.6 -15.7V-13.9H111.1V-15.7ZM105.6 -11.6V-9.8H111.1V-11.6ZM105.6 -19.8V-18.1H111.1V-19.8ZM102.7 -22.3H114.1V-7.3H102.7Z"/>
+ </g>
+</svg>
