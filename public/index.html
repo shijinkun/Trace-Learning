@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e8f0fd">
+  <meta name="description" content="芽迹 Trace，一处安静的学习空间：检索资料、主动复习、安排课程。">
+  <title>芽迹 Trace · 学习工作台</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./glass.css">
+  <link rel="stylesheet" href="./crystal.css">
+  <link rel="stylesheet" href="./motion.css">
+  <link rel="stylesheet" href="./companion.css">
+  <link rel="stylesheet" href="./pal-editor.css">
+  <link rel="stylesheet" href="./group-ui.css">
+  <link rel="stylesheet" href="./entry.css">
+  <link rel="stylesheet" href="./blind-box.css">
+  <link rel="stylesheet" href="./box-scene.css">
+  <link rel="stylesheet" href="./schedule-import.css">
+  <link rel="stylesheet" href="./pal-chat.css">
+  <link rel="stylesheet" href="./social.css">
+  <link rel="stylesheet" href="./group-switch.css">
+  <script type="module" src="./app.js"></script>
+  <script type="module" src="./lake.js"></script>
+  <script type="module" src="./motion.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#app-main">跳到主要内容</a>
+
+  <svg class="svg-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9m0 2c-5.8 0-8-3.2-8-8 5.5-.4 8 2.4 8 8Zm0-3c0-5.4 2.8-8 8-8 .2 5.4-2.6 8-8 8Z"/><path d="M8 21h8"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></symbol>
+    <symbol id="i-review" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.1 8.2A7 7 0 0 1 18.8 7L20 12M4 12l1.2 5a7 7 0 0 0 12.7-1.2"/></symbol>
+    <symbol id="i-plan" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h4m-4 4h2m4 0 1.5 1.5L18 14"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H11v18H6.5A2.5 2.5 0 0 0 4 22Zm16 0A2.5 2.5 0 0 0 17.5 2H13v18h4.5A2.5 2.5 0 0 1 20 22Z"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/></symbol>
+    <symbol id="i-shirt" viewBox="0 0 24 24"><path d="m8 4-5 3 2 5 3-1v10h8V11l3 1 2-5-5-3c0 2-1.8 3-4 3S8 6 8 4Z"/></symbol>
+    <symbol id="i-pair" viewBox="0 0 24 24"><circle cx="9.2" cy="8.4" r="3.1"/><path d="M3.9 20c.2-3.4 2.5-5.4 5.3-5.4 2.9 0 5.1 2 5.3 5.4"/><circle cx="16.9" cy="9.6" r="2.4"/><path d="M15.7 14.9c2.6.2 4.6 2 4.8 4.7"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-5-5 5 5-5 5"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="m14 5 5 5M4 20l3.5-.7L20 6.8 17.2 4 4.7 16.5Z"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 3h6l1 4H8Zm-2 4 1 14h8l1-14M10 11v6m4-6v6"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></symbol>
+    <symbol id="i-paste" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="17" rx="2"/><path d="M9 5V2h6v3M9 11h6m-6 4h6m-6 4h3"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 3C10 2 3 7 4 14c1 7 10 8 14 2 2-3 2-8 2-13Z"/><path d="M3 22c3-7 7-11 13-14"/></symbol>
+    <symbol id="i-source" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M14 3v5h5M8 12h7m-7 4h7"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m3 3 18 9-18 9 3-9Zm3 9h15"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8Zm7 14 .8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8Z"/></symbol>
+    <symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14c1 2 2.3 3 4 3s3-1 4-3M9 9h.01M15 9h.01"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 15.5A9 9 0 0 1 8.5 4 9 9 0 1 0 20 15.5Z"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5Z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></symbol>
+  </svg>
+
+  <aside class="sidebar" id="sidebar" aria-label="主导航">
+    <button class="brand" type="button" data-route="home" aria-label="返回伙伴主页">
+      <span class="brand-mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 39V21m0 6C13 27 9 21 10 11c10-1 15 5 14 16Zm0-6C23 11 28 6 39 7c1 10-5 15-15 14Z"/><path d="M16 39h16"/></svg></span>
+      <span><strong>芽迹</strong><small>TRACE</small></span>
+    </button>
+
+    <nav class="main-nav">
+      <button class="nav-item active" type="button" data-route="home" aria-current="page"><svg><use href="#i-home"/></svg><span>伙伴主页</span></button>
+      <button class="nav-item nav-group" type="button" data-route="group"><svg><use href="#i-pair"/></svg><span>学习小组</span></button>
+      <button class="nav-item" type="button" data-route="review"><svg><use href="#i-review"/></svg><span>主动复习</span><span class="nav-count" id="review-nav-count">0</span></button>
+      <button class="nav-item" type="button" data-route="plans"><svg><use href="#i-plan"/></svg><span>我的计划</span></button>
+      <button class="nav-item" type="button" data-route="materials"><svg><use href="#i-book"/></svg><span>学习资料</span></button>
+      <button class="nav-item" type="button" data-route="schedule"><svg><use href="#i-calendar"/></svg><span>我的课表</span></button>
+      <button class="nav-item" type="button" data-route="wardrobe"><svg><use href="#i-shirt"/></svg><span>伙伴衣橱</span></button>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="tiny-note"><svg><use href="#i-leaf"/></svg><span>慢慢学，也是在向前。</span></div>
+      <div class="profile-row">
+        <span class="profile-avatar"><svg><use href="#i-sprout"/></svg></span>
+        <button class="nickname-button" id="nickname-button" type="button" title="修改昵称"><strong id="sidebar-name">同学</strong><svg><use href="#i-edit"/></svg></button>
+      </div>
+      <div class="growth-copy"><span id="growth-stage">新芽初长</span><span id="growth-label">0 / 50</span></div>
+      <div class="growth-track" role="progressbar" aria-label="伙伴成长进度" aria-valuemin="0" aria-valuemax="50" aria-valuenow="0" id="growth-progress"><span id="growth-bar"></span></div>
+    </div>
+  </aside>
+  <button class="sidebar-scrim" id="sidebar-scrim" type="button" aria-label="关闭导航"></button>
+
+  <div class="workspace">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="icon-button mobile-menu" id="mobile-menu" type="button" aria-label="打开导航" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
+        <div class="breadcrumb"><span>芽迹学习桌</span><svg><use href="#i-chevron"/></svg><strong id="breadcrumb-current">伙伴主页</strong></div>
+      </div>
+      <div class="topbar-right">
+        <span class="mode-badge"><i></i><span id="connection-mode">本地学习模式</span></span>
+        <time id="today-date"></time>
+      </div>
+    </header>
+
+    <main id="app-main" tabindex="-1">
+      <section class="view active" data-view="home" aria-labelledby="home-title">
+        <section class="hero" aria-label="今日学习引导">
+          <div class="hero-copy">
+            <header class="greeting-header">
+              <p class="section-kicker" id="diary-date">学习手账 · 今日</p>
+              <h1 id="home-title"><span id="greeting">早上好</span>，<span id="greeting-name">同学</span><span class="title-dot">。</span></h1>
+              <p class="sr-only" id="greeting-subtitle" aria-hidden="true">把新知留在纸上，也把一点点进步留在心里。</p>
+              <p class="hero-tip">今天想聊点什么？也可以从一个问题开始。</p>
+            </header>
+            <div class="hero-actions">
+              <button class="primary-button" id="start-review" type="button">开始复习<svg><use href="#i-arrow"/></svg></button>
+              <button class="entry-group-button" type="button" data-route="group"><svg><use href="#i-pair"/></svg>学习小组</button>
+              <button class="pal-switch" type="button" data-edit-pal><svg><use href="#i-spark"/></svg><span>制作伙伴</span></button>
+            </div>
+            <span class="hero-meta" id="hero-review-meta">今天，从一道小题开始</span>
+          </div>
+        </section>
+
+        <div class="home-layout">
+          <div class="home-main">
+            <section class="home-section schedule-preview" aria-labelledby="schedule-preview-title">
+              <div class="section-heading">
+                <div><p class="section-kicker">FOLLOW THE RHYTHM</p><h2 id="schedule-preview-title">跟课表学习</h2></div>
+                <button class="text-button" type="button" data-route="schedule">完整课表<svg><use href="#i-arrow"/></svg></button>
+              </div>
+              <div class="home-course-list" id="home-course-list"></div>
+            </section>
+
+            <section class="home-section ask-section" aria-labelledby="ask-title">
+              <div class="section-heading">
+                <div><p class="section-kicker">CHAT & ASK</p><h2 id="ask-title">和团子聊聊</h2></div>
+                <span class="section-note" id="ask-note">不用上传资料，直接聊或提问都可以</span>
+              </div>
+              <div class="chat-list" id="chat-list" role="log" tabindex="0" aria-label="伙伴对话记录" aria-live="polite">
+                <div class="chat-intro"><svg><use href="#i-message"/></svg><p>想说什么就直接发给我。回答里如果引用了你的资料，点「查看原文」就能核对上下文。</p></div>
+              </div>
+              <div class="question-chips" aria-label="示例问题">
+                <span>试着问</span>
+                <button type="button" data-question="什么是费曼学习法？">什么是费曼学习法？</button>
+                <button type="button" data-question="细胞膜有什么作用？">细胞膜有什么作用？</button>
+                <button type="button" data-question="如何做间隔复习？">如何做间隔复习？</button>
+              </div>
+              <form class="ask-form" id="ask-form">
+                <div class="ask-toolbar">
+                  <label for="ask-material">参考资料</label>
+                  <select id="ask-material" aria-label="选择参考资料（可选）"><option value="all">全部学习资料</option></select>
+                  <span id="ask-keys">Enter 发送 · Shift + Enter 换行</span>
+                </div>
+                <div class="ask-input-row">
+                  <textarea id="ask-input" rows="2" maxlength="300" required aria-label="给伙伴发消息" aria-describedby="ask-keys" enterkeyhint="send" placeholder="聊聊今天的心情，或问我一个问题…"></textarea>
+                  <button class="send-button" type="submit" aria-label="发送消息"><svg><use href="#i-send"/></svg><span>发送</span></button>
+                </div>
+              </form>
+            </section>
+          </div>
+
+          <aside class="right-rail" aria-label="今日学习侧栏">
+            <section class="rail-section harvest-section" aria-labelledby="harvest-title">
+              <div class="rail-heading"><h2 id="harvest-title">每日收获</h2><svg><use href="#i-leaf"/></svg></div>
+              <div id="harvest-content"></div>
+              <p class="rail-footnote" id="harvest-note">每一个小勾，都是成长的新叶。</p>
+            </section>
+            <section class="rail-section goal-section" aria-labelledby="goal-title">
+              <div class="rail-heading"><h2 id="goal-title">今日小目标</h2><span id="goal-count">0 / 0</span></div>
+              <div class="goal-list" id="goal-list"></div>
+              <form class="goal-form" id="goal-form"><label class="sr-only" for="goal-input">新增今日小目标</label><input id="goal-input" maxlength="60" required placeholder="写下一个能做到的小目标"><button class="icon-button" type="submit" aria-label="新增目标"><svg><use href="#i-plus"/></svg></button></form>
+            </section>
+            <section class="rail-section" id="group-home" aria-label="学习小组"></section>
+            <section class="rail-section recent-section" aria-labelledby="recent-title">
+              <div class="rail-heading"><h2 id="recent-title">最近资料</h2><button class="icon-button small" type="button" data-route="materials" aria-label="查看全部资料"><svg><use href="#i-arrow"/></svg></button></div>
+              <div class="recent-materials" id="recent-materials"></div>
+              <button class="quiet-add-button" id="quick-add-material" type="button"><svg><use href="#i-plus"/></svg>粘贴一份新资料</button>
+            </section>
+          </aside>
+        </div>
+      </section>
+
+      <section class="view" data-view="review" aria-labelledby="review-title" hidden>
+        <header class="page-header"><div><p class="section-kicker">ACTIVE RECALL</p><h1 id="review-title">主动复习</h1><p>先试着回忆，再回到原文。这里使用本地规则出题与关键词核对，不冒充模型评分。</p></div><span class="page-emblem"><svg><use href="#i-review"/></svg></span></header>
+        <div class="review-toolbar">
+          <div class="field inline-field"><label for="review-material">从这份资料出题</label><select id="review-material"></select></div>
+          <button class="primary-button" id="new-quiz" type="button"><svg><use href="#i-spark"/></svg>换一道题</button>
+          <span class="toolbar-note" id="review-status">每次只专注一道题</span>
+        </div>
+        <div id="quiz-container"></div>
+      </section>
+
+      <section class="view" data-view="plans" aria-labelledby="plans-title" hidden>
+        <header class="page-header"><div><p class="section-kicker">MY REVIEW PLAN</p><h1 id="plans-title">我的计划</h1><p>把值得再想一次的内容留下，在合适的日子与它重逢。</p></div><button class="primary-button" id="add-plan-button" type="button"><svg><use href="#i-plus"/></svg>新建计划</button></header>
+        <div class="filter-tabs" id="plan-filters" aria-label="计划筛选"><button class="active" type="button" data-plan-filter="today">今日</button><button type="button" data-plan-filter="upcoming">待复习</button><button type="button" data-plan-filter="completed">已完成</button><button type="button" data-plan-filter="all">全部</button></div>
+        <div class="plan-list" id="plan-list"></div>
+      </section>
+
+      <section class="view" data-view="materials" aria-labelledby="materials-title" hidden>
+        <header class="page-header"><div><p class="section-kicker">MY READING DESK</p><h1 id="materials-title">学习资料</h1><p>粘贴文字或导入 TXT、MD 文件，所有检索都从这些真实内容出发。</p></div><div class="header-actions"><button class="secondary-button" id="import-material" type="button"><svg><use href="#i-upload"/></svg>导入文件</button><button class="primary-button" id="paste-material" type="button"><svg><use href="#i-paste"/></svg>粘贴资料</button><input class="sr-only" id="material-file" type="file" accept=".txt,.md,text/plain,text/markdown" multiple></div></header>
+        <div class="material-toolbar"><label class="search-field"><svg><use href="#i-search"/></svg><input id="material-search" type="search" placeholder="搜索标题或正文" aria-label="搜索学习资料"></label><select id="material-course-filter" aria-label="按课程筛选资料"><option value="all">全部课程</option></select></div>
+        <div class="material-workspace">
+          <div class="material-index"><div class="list-caption"><span>资料目录</span><span id="material-total">0 份</span></div><div id="material-list"></div></div>
+          <article class="source-paper" id="material-preview"><div class="empty-state"><svg><use href="#i-book"/></svg><h2>选一份资料，慢慢读</h2><p>原文会显示在这里，也可以直接提问或出一道题。</p></div></article>
+        </div>
+      </section>
+
+      <section class="view" data-view="schedule" aria-labelledby="schedule-title" hidden>
+        <header class="page-header"><div><p class="section-kicker">WEEKLY RHYTHM</p><h1 id="schedule-title">我的课表</h1><p>课程、资料与复习彼此相连。今天该学什么，一眼就知道。</p></div><div class="si-actions"><button class="secondary-button" id="import-schedule" type="button"><svg><use href="#i-upload"/></svg>导入课表</button><button class="primary-button" id="add-course-button" type="button"><svg><use href="#i-plus"/></svg>添加课程</button></div></header>
+        <div class="si-toolbar">
+          <label>教学周 <select id="schedule-week" aria-label="教学周"></select></label>
+          <label>第一周周一 <input id="term-monday" type="date" aria-label="第一周周一"></label>
+          <span id="term-hint"></span>
+        </div>
+        <div class="week-strip" id="weekday-filter" aria-label="按星期筛选课程"><button type="button" data-weekday="1"><span>一</span><small>MON</small></button><button type="button" data-weekday="2"><span>二</span><small>TUE</small></button><button type="button" data-weekday="3"><span>三</span><small>WED</small></button><button type="button" data-weekday="4"><span>四</span><small>THU</small></button><button type="button" data-weekday="5"><span>五</span><small>FRI</small></button><button type="button" data-weekday="6"><span>六</span><small>SAT</small></button><button type="button" data-weekday="0"><span>日</span><small>SUN</small></button></div>
+        <div class="schedule-summary"><h2 id="schedule-day-title">今日课程</h2><p id="schedule-note"></p></div>
+        <div class="course-list" id="course-list"></div>
+      </section>
+
+      <section class="view" data-view="wardrobe" aria-labelledby="wardrobe-title" hidden>
+        <header class="page-header"><div><p class="section-kicker">STUDY COMPANIONS</p><h1 id="wardrobe-title">伙伴衣橱</h1><p>先拆一只见面礼，之后每完成一条新计划再得一只。</p></div><span class="page-emblem apricot"><svg><use href="#i-shirt"/></svg></span></header>
+        <section class="pal-studio" aria-labelledby="pal-title">
+          <div class="pal-studio-intro">
+            <h2 id="pal-title">团子 · 示例伙伴</h2>
+            <p id="pal-description">选择图片，做一个专属学习伙伴。</p>
+          </div>
+          <div class="pal-studio-actions">
+            <button type="button" id="reset-pal" class="text-button" hidden>恢复示例</button>
+            <button type="button" class="primary-button" data-edit-pal><svg><use href="#i-spark"/></svg><span>制作伙伴</span></button>
+          </div>
+        </section>
+        <div id="blind-box-root"></div>
+        <div class="wardrobe-layout fitting-only">
+          <section class="pal-fitting-room" aria-label="伙伴试衣间"><div class="fitting-sun"></div><svg class="fitting-plant" viewBox="0 0 100 120" aria-hidden="true"><path d="M50 112V48m0 35C27 83 18 67 21 45c22-2 33 13 29 38Zm0-17C49 39 61 24 83 26c2 23-11 38-33 40Z"/><path d="M30 112h40M25 116h50"/></svg><trace-pal id="wardrobe-pal" size="260" mood="idle" outfit="none" aria-label="试穿装扮的学习伙伴"></trace-pal><p id="wardrobe-message">今天想穿哪一件呢？</p><div class="fitting-actions"><button class="secondary-button" id="greet-pal" type="button"><svg><use href="#i-smile"/></svg>打个招呼</button><button class="text-button" id="rest-pal" type="button"><svg><use href="#i-moon"/></svg>休息一下</button></div></section>
+        </div>
+      </section>
+
+      <section class="view" data-view="group" aria-label="学习小组" hidden>
+        <div class="study-switch" role="group" aria-label="选择小组模式" data-study-tabs>
+          <button type="button" data-study-mode="people" aria-pressed="true" aria-controls="social-root"><svg aria-hidden="true"><use href="#i-pair"/></svg>真人讨论</button>
+          <button type="button" data-study-mode="practice" aria-pressed="false" aria-controls="group-root"><svg aria-hidden="true"><use href="#i-book"/></svg>模拟练习</button>
+        </div>
+        <div id="social-root"><p>正在打开真人讨论…</p></div>
+        <div id="group-root" hidden></div>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="dialog" id="app-dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div></dialog>
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

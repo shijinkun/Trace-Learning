@@ -1,0 +1,112 @@
+/* 盲盒与装扮图鉴 */
+.bb-panel, .bb-modal {
+  --bb-ink: #243557; --bb-light: #526992; --bb-blue: #5059d9;
+  color: var(--bb-ink); min-width: 0;
+}
+.bb-panel { display: grid; gap: 16px; margin: 18px 0 30px; }
+.bb-panel *, .bb-modal * { box-sizing: border-box; }
+.bb-panel .bb-btn, .bb-modal .bb-btn {
+  font: inherit; font-size: 13px; font-weight: 600; line-height: 1.4;
+  appearance: none; cursor: pointer; color: inherit; min-width: 0;
+  background: none; border: 0; padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+.bb-btn:focus-visible { outline: 3px solid #5b63df; outline-offset: 3px; }
+.bb-btn:disabled { cursor: default; }
+.bb-banner {
+  position:relative; isolation:isolate; overflow:hidden; display:flex; align-items:center;
+  padding:26px clamp(20px,3.4vw,46px); min-height:215px; border-radius:26px;
+  border:1px solid #e2eaffd9; color:#fff;
+  background:radial-gradient(ellipse at 75% 116%,#6ae1ed99,transparent 36%),
+    radial-gradient(ellipse at 78% 68%,#6678de,#414697 32%,transparent 66%),
+    linear-gradient(124deg,#121d4d,#232961 55%,#232056);
+  box-shadow:inset 0 0 0 4px #eef1ff0b,0 12px 30px -15px #132a805c;
+}
+.bb-banner::before,.bb-banner::after {
+  content:""; position:absolute; right:-7%; top:14%; width:58%; height:77%; border-radius:50%;
+  border:1px solid #c2d6ff4d; transform:rotate(-13deg); pointer-events:none;
+}
+.bb-banner::after {top:6%;right:-3%;width:51%;height:87%;border-color:#f5d5a236;transform:rotate(12deg)}
+.bb-intro {width:67%;z-index:1;position:relative}
+.bb-banner .bb-heading {color:#fff;font-weight:650;letter-spacing:.05em;font-size:clamp(22px,2vw,28px)}
+.bb-banner .bb-heading::before {content:"✦";color:#ffe4a4;margin-right:10px;font-size:.8em}
+.bb-banner .bb-description {color:#dbe6ff;margin:7px 0 19px;font-size:13px;line-height:1.7}
+.bb-options {display:flex;align-items:center;gap:8px 15px;flex-wrap:wrap}
+.bb-banner .bb-btn.bb-launch {color:#452906;border:1px solid #fff4bc;background:linear-gradient(115deg,#fff7d3,#ffd38d);box-shadow:inset 0 2px 2px #fff8,0 4px 14px #13164b4d;border-radius:24px;padding:11px 20px}
+.bb-banner .bb-btn.bb-launch:disabled {background:#cdd5ff20;box-shadow:none;color:#dee3ff;border-color:#edf2ff42;opacity:.84}
+.bb-banner .bb-btn.bb-preview {font-size:13px;color:#fffcf4;display:inline-flex;align-items:center;gap:6px;padding:9px 1px}
+.bb-banner .bb-launch:disabled + .bb-preview {padding:10px 17px;border-radius:24px;color:#442c17;background:linear-gradient(110deg,#fff5d9,#ffd490);box-shadow:0 4px 12px #12143c44}
+.bb-banner .bb-launch:disabled + .bb-preview::before {background:#724520}
+.bb-banner .bb-preview::before {content:"";width:10px;height:12px;clip-path:polygon(0 0,100% 50%,0 100%);background:#f0dca8}
+.bb-banner .bb-preview:hover {text-decoration:underline;text-underline-offset:4px}
+.bb-banner .bb-btn:focus-visible {outline-color:#fff4c9}
+.bb-heading, .bb-description { margin: 0; }
+.bb-heading { font-size: 19px; letter-spacing: .015em; line-height: 1.4; }
+.bb-description { font-size: 13px; color: var(--bb-light); margin: 7px 0 15px; line-height: 1.75; }
+.bb-btn.bb-accent, .bb-btn.bb-ghost, .bb-btn.bb-tab {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 10px 16px; border-radius: 15px; min-height: 42px;
+  background: #fff9; border: 1px solid #fffffff0;
+  box-shadow: 0 3px 12px #4e61be0e;
+  transition: transform .18s, box-shadow .18s, background-color .18s;
+}
+.bb-btn.bb-accent, .bb-btn.bb-tab[aria-pressed=true] {
+  color: #fff; background: linear-gradient(120deg, #506fe4, #6d54d9);
+  border-color: #ffffff55; box-shadow: 0 6px 15px #5060d13d, inset 0 1px 2px #ffffff54;
+}
+.bb-btn.bb-accent:disabled, .bb-btn.bb-ghost:disabled {
+  color: #54658d; background: #dde7f9; box-shadow: none; cursor: default;
+}
+.bb-heading-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; }
+.bb-total { font-size: 13px; color: var(--bb-blue); font-variant-numeric: tabular-nums; }
+.bb-tabs { display: flex; flex-wrap: wrap; gap: 7px; }
+.bb-btn.bb-tab { border-radius: 99px; padding: 7px 14px; min-height: 37px; font-size: 12px; }
+.bb-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.bb-btn.bb-card {
+  position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px;
+  padding: 11px 4px 14px; background: linear-gradient(155deg, #ffffffde, #eaf4ffad);
+  border-radius: 21px; border: 1px solid #fff; box-shadow: 0 5px 15px #6087c110;
+  transition: transform .18s, box-shadow .18s;
+}
+.bb-card strong { font-size: 13px; font-weight: 600; overflow-wrap: anywhere; }
+.bb-card .bb-rarity { font-size: 11px; color: #617399; font-weight: 500; }
+.bb-card[data-rarity="稀有"] .bb-rarity { color: #7451c8; }
+.bb-card[data-rarity="典藏"] .bb-rarity { color: #976012; }
+.bb-card[data-rarity="稀有"] { background: linear-gradient(150deg, #fff, #e5deffb0); }
+.bb-card[data-rarity="典藏"] { background: linear-gradient(150deg, #fffffb, #ffe7bfa8); }
+.bb-art { display: block; width: min(88%, 115px); aspect-ratio: 1; pointer-events: none; }
+.bb-art svg {
+  width: 100%; height: 100%; display: block; min-height: 0; max-width: 100%; pointer-events: none;
+}
+.bb-card:disabled .bb-art { opacity: .68; filter: saturate(.56); }
+.bb-card:disabled::before {
+  content: '?'; position: absolute; top: 9px; right: 9px; z-index: 1;
+  width: 18px; height: 18px; border-radius: 50%; line-height: 18px;
+  color: #52689a; font-size: 11px; background: #fff9;
+}
+.bb-card:disabled { background: #f4f8ff7a; color: #607493; }
+.bb-card:disabled .bb-rarity::after { content: ' · 未获得'; }
+.bb-current {
+  position: absolute; top: 5px; right: 5px; padding: 3px 7px;
+  border-radius: 15px; font-size: 10px; color: #fff; background: #5865d9;
+}
+.bb-card:has(.bb-current) { border-color: #7785ff; box-shadow: inset 0 0 0 1px #96a4ff; }
+
+@media(hover:hover) {
+  .bb-btn:not(:disabled):not(.bx-strip):hover {transform:translateY(-2px)}
+  .bb-btn.bb-card:not(:disabled):hover {box-shadow:0 9px 22px #4b67bd29}
+}
+@media(max-width:860px){.bb-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){
+  .bb-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .bb-banner{padding:18px 16px;min-height:172px;border-radius:20px}
+  .bb-banner .bb-description{margin:5px 0 12px;font-size:12px}
+  .bb-btn.bb-tab{padding:8px 10px}
+  .bb-banner .bb-btn.bb-launch{font-size:12px;padding:9px 13px;min-height:36px}
+  .bb-banner .bb-btn.bb-preview{font-size:12px;padding:5px 2px}
+  .bb-options{gap:6px 12px}
+  .bb-banner .bb-heading{font-size:20px}
+}
+@media(prefers-reduced-motion:reduce){
+  .bb-panel *, .bb-modal *, .bb-modal[open] {animation:none !important;transition:none !important}
+}

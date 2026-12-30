@@ -1,0 +1,20 @@
+{
+  "name": "yaji-trace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "芽迹 Trace · A personal study companion with consent-based discussion reviews, note references and active recall.",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shijinkun/Trace-Learning.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24.14.0 <25"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test --test-concurrency=1",
+    "test:duanyan": "node src/check-duanyan.js"
+  }
+}

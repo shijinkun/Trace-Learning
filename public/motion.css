@@ -1,0 +1,145 @@
+@charset "UTF-8";
+/* 芽迹 · 液态玻璃动效层（失败时内容照常可见） */
+/* 首屏时间线：0.76 秒触水，1.55 秒图文落定，2.90 秒起淡出，3.60 秒进入工作台。 */
+.m-intro {
+  --pal-edge: clamp(120px, 25vmin, 176px);
+  --pool-y: calc(50% - 37px);
+  --impact: .76s;
+  position: fixed; z-index: 900; inset: 0; overflow: hidden; isolation: isolate;
+  background: radial-gradient(120% 90% at 50% 38%, rgba(238,247,255,.96), rgba(208,229,247,.96) 48%, rgba(166,196,227,.98));
+  backdrop-filter: blur(16px) saturate(1.15);
+  animation: m-out .7s ease 2.9s forwards;
+}
+@keyframes m-out { to { opacity: 0; visibility: hidden; } }
+.m-refract {
+  position: absolute; top: var(--pool-y); left: 50%;
+  width: 68vmin; height: 68vmin; border-radius: 50%; border: 1px solid rgba(255,255,255,.55);
+  box-shadow: 0 0 60px rgba(255,255,255,.6), inset 0 0 40px rgba(214,236,255,.5);
+  opacity: 0; animation: m-refract 1.65s cubic-bezier(.16,.75,.3,1) var(--impact) forwards;
+}
+@keyframes m-refract {
+  0% { opacity: 0; transform: translate(-50%,-50%) scale(.06); }
+  32% { opacity: .92; }
+  100% { opacity: 0; transform: translate(-50%,-50%) scale(1.55); }
+}
+.m-drop {
+  position: absolute; top: calc(var(--pool-y) - 112px); left: 50%;
+  width: 24px; height: 32px; margin-left: -12px; opacity: 0;
+  filter: drop-shadow(0 0 12px rgba(150,200,255,.95));
+  animation: m-fall .82s cubic-bezier(.45,0,.8,.62) .1s forwards;
+}
+.m-drop svg { width: 100%; height: 100%; }
+@keyframes m-fall {
+  0% { opacity: 0; transform: translateY(-42px) scale(.72); }
+  16% { opacity: 1; }
+  80% { opacity: 1; transform: translateY(92px); }
+  100% { opacity: 0; transform: translateY(104px) scale(.55); }
+}
+.m-ripples { position: absolute; top: var(--pool-y); left: 50%; }
+.m-ripples i {
+  position: absolute; width: var(--w); height: var(--w); border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.9); opacity: 0;
+  box-shadow: 0 0 16px rgba(186,219,255,.65);
+  animation: m-ring 1.58s cubic-bezier(.2,.65,.25,1) calc(var(--impact) + var(--d)) forwards;
+}
+.m-ripples i:first-child { --d: 0s; --w: 154px; }
+.m-ripples i:nth-child(2) { --d: .14s; --w: 222px; }
+.m-ripples i:nth-child(3) { --d: .28s; --w: 310px; }
+@keyframes m-ring {
+  0% { transform: translate(-50%,-50%) scale(.03); }
+  20% { opacity: .9; }
+  100% { transform: translate(-50%,-50%) scale(1); opacity: 0; }
+}
+.m-intro .m-pal {
+  position: absolute; top: var(--pool-y); left: 50%;
+  width: var(--pal-edge); height: var(--pal-edge); opacity: 0;
+  filter: drop-shadow(0 12px 14px rgba(56,84,160,.18));
+  animation: m-pal-arrive .78s cubic-bezier(.16,.78,.3,1) var(--impact) forwards;
+}
+@keyframes m-pal-arrive {
+  0% { opacity: 0; transform: translate(-50%,-40%) scale(.24); }
+  70% { opacity: 1; transform: translate(-50%,-52%) scale(1.035); }
+  100% { opacity: 1; transform: translate(-50%,-50%) scale(1); }
+}
+.m-word {
+  position: absolute; top: calc(var(--pool-y) + var(--pal-edge) / 2 + 4px); left: 50%;
+  color: #223c64; text-align: center; white-space: nowrap; opacity: 0;
+  font-family: "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  animation: m-word .68s cubic-bezier(.2,.7,.2,1) .87s forwards;
+}
+.m-word strong { display: block; font-size: 32px; font-weight: 600; line-height: 1.2; letter-spacing: 12px; text-indent: 12px; }
+.m-word span { display: block; margin-top: 7px; color: #435e87; font-size: 11px; line-height: 1; font-weight: 600; letter-spacing: 7px; text-indent: 7px; }
+@keyframes m-word {
+  from { opacity: 0; transform: translate(-50%,12px); filter: blur(5px); }
+  to { opacity: 1; transform: translateX(-50%); filter: blur(0); }
+}
+.m-skip {
+  position: absolute; bottom: max(26px, env(safe-area-inset-bottom)); left: 50%;
+  margin: 0; color: #3a567a; font-size: 12px; letter-spacing: 1px;
+  transform: translateX(-50%); white-space: nowrap;
+}
+@media (max-height: 310px) {
+  .m-intro { --pal-edge: 94px; --pool-y: calc(50% - 30px); }
+  .m-word strong { font-size: 24px; }
+  .m-word span { margin-top: 3px; }
+  .m-skip { bottom: 8px; font-size: 11px; }
+}
+/* 重播按钮回到顶栏胶囊内，静态跟随日期，不再 fixed 遮挡移动端入口 */
+.m-replay{position:static;display:inline-grid;place-items:center;flex:0 0 auto;width:22px;height:22px;margin-left:2px;padding:0;border:1px solid rgba(74,90,224,.26);border-radius:50%;background:rgba(214,236,255,.52);color:#2c389e;opacity:.95;box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -4px 8px -6px rgba(74,112,214,.6),0 4px 10px -8px rgba(24,42,110,.55);transition:opacity .25s,transform .32s cubic-bezier(.34,1.5,.64,1),background .25s}
+.m-replay:hover,.m-replay:focus-visible{opacity:1;transform:scale(1.1);background:rgba(232,244,255,.92);border-color:rgba(74,90,224,.44)}
+.m-replay svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
+
+/* ② 滚动叙事：脚本按需添加 .m-reveal；失败即无隐藏样式 */
+.m-reveal{opacity:0;transform:translate3d(0,16px,0);transition:opacity .72s cubic-bezier(.2,.7,.2,1) var(--m-delay,0ms),transform .72s cubic-bezier(.2,.7,.2,1) var(--m-delay,0ms)}
+.m-reveal.is-in{opacity:1;transform:none}
+.hero{position:relative}
+/* 阶段一标签：改挂在标题上方的小标上，不再占用 .hero::after（那里留给 crystal 的玻璃描边） */
+.hero .greeting-header .section-kicker::before{content:"01 · 回忆";flex:0 0 auto;padding:3px 8px;border:1px solid rgba(94,110,235,.34);border-radius:999px;background:linear-gradient(135deg,rgba(255,255,255,.78),rgba(215,226,255,.58));color:#3b41b6;font:600 9.5px/1.4 ui-monospace,"SFMono-Regular",Consolas,monospace;letter-spacing:.08em;white-space:nowrap;box-shadow:0 3px 8px -4px rgba(58,70,196,.6),inset 0 1px 0 rgba(255,255,255,.9)}
+.home-section .section-heading h2::before{display:inline-block;margin-right:8px;padding:3px 7px;border:1px solid rgba(94,110,235,.3);border-radius:20px;background:rgba(228,236,255,.6);color:var(--crystal-indigo,#4a5ae0);vertical-align:3px;font:600 9px/1 monospace;letter-spacing:.12em}
+.schedule-preview .section-heading h2::before{content:"02 · 课程"}
+.ask-section .section-heading h2::before{content:"03 · 提问"}
+.m-dock{position:fixed;z-index:40;left:50%;bottom:22px;display:flex;align-items:center;gap:2px;padding:5px 8px 8px;border:1px solid rgba(255,255,255,.78);border-radius:22px;background:rgba(238,245,255,.78);box-shadow:0 12px 30px -14px rgba(24,42,110,.42),inset 0 1px 0 rgba(255,255,255,.95);backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);opacity:0;visibility:hidden;transform:translate(-50%,12px);transition:opacity .4s ease,transform .5s cubic-bezier(.2,.8,.2,1),visibility .4s}
+.m-dock.is-on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.m-dock button{position:relative;display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border:0;border-radius:16px;background:transparent;color:#3d4b75;font-size:11px;font-weight:500;transition:color .25s,background .25s}
+.m-dock button i{font:600 9px/1 ui-monospace,"SFMono-Regular",Consolas,monospace;letter-spacing:.08em;color:#5468cc;opacity:.8}
+.m-dock button.is-active{background:rgba(74,90,224,.14);color:#243191}
+.m-dock button.is-active i{color:#1f2b8c;opacity:1}
+.m-dock-line{position:absolute;left:16px;right:16px;bottom:4px;height:2px;overflow:hidden;border-radius:2px;background:rgba(74,90,224,.16)}
+.m-dock-line i{display:block;width:100%;height:100%;background:linear-gradient(90deg,#9cc2f7,var(--crystal-indigo,#4a5ae0));transform:scaleX(var(--m-prog,0));transform-origin:0 50%;transition:transform .18s linear}
+
+/* ③ 路由入场轻扫、导航胶囊、指针高光 */
+.view{position:relative}
+.view.active{animation:m-view-in .55s cubic-bezier(.16,.82,.28,1) both}
+@keyframes m-view-in{from{opacity:0;transform:translate3d(0,12px,0);filter:blur(5px)}to{opacity:1;transform:none;filter:none}}
+.view.active::after{content:"";position:absolute;z-index:1;inset:0;pointer-events:none;opacity:0;background:linear-gradient(104deg,transparent 38%,rgba(255,255,255,.5) 50%,transparent 62%) no-repeat;background-size:260% 100%;background-position:130% 0;animation:m-sheen 1s cubic-bezier(.3,.7,.2,1) .06s both}
+@keyframes m-sheen{0%{opacity:0;background-position:130% 0}16%{opacity:.85}100%{opacity:0;background-position:-30% 0}}
+.main-nav{position:relative}
+/* 胶囊只包围一个选中项：位置与尺寸全部来自真实 offset，横向/纵向都由 translate3d 走 */
+.m-capsule{position:absolute;z-index:0;left:0;top:0;width:var(--m-w,0px);height:var(--m-h,0px);border:1px solid rgba(255,255,255,.8);border-radius:999px;background:linear-gradient(135deg,rgba(255,255,255,.97),rgba(222,233,255,.92));box-shadow:inset 0 1px 0 #fff,inset 0 -10px 18px -14px rgba(70,90,200,.5),0 10px 20px -14px rgba(18,38,96,.5);transform:translate3d(var(--m-x,0px),var(--m-y,0px),0);opacity:0;pointer-events:none}
+.m-capsule.is-ready{opacity:1;transition:transform .58s cubic-bezier(.34,1.42,.5,1),width .3s cubic-bezier(.3,.8,.3,1),height .3s ease,opacity .3s ease}
+.main-nav.m-nav .nav-item{position:relative;z-index:1}
+.main-nav.m-nav .nav-item.active{background:transparent !important;box-shadow:none !important}
+/* 顶栏底色：半透明珍珠蓝白 ≥ .66，保留立体描边与光泽 */
+.sidebar{background:linear-gradient(150deg,rgba(255,255,255,.88),rgba(240,246,255,.72) 52%,rgba(230,239,255,.74))}
+/* 未选中导航项：深墨蓝字与图标，避免深蓝压深蓝 */
+.sidebar .nav-item{color:#12294f}
+.sidebar .nav-item svg{color:#12294f;opacity:.95}
+button.m-glow{position:relative;transition:transform .34s cubic-bezier(.34,1.5,.64,1)}
+button.m-glow::after{content:"";position:absolute;z-index:2;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(90px circle at var(--m-mx,50%) var(--m-my,50%),rgba(255,255,255,.55),rgba(255,255,255,0) 68%);opacity:var(--m-o,0);transition:opacity .3s ease}
+button.m-glow:active{transform:scale(.955);transition:transform .09s ease}
+
+/* 阶段定位避开固定栏：桌面让出浮动顶栏 110px，窄屏让出吸顶栏 70px */
+.hero,.home-section{scroll-margin-top:110px}
+@media (max-width:1024px){.m-capsule{border-radius:12px}.hero,.home-section{scroll-margin-top:70px}.sidebar{background:linear-gradient(180deg,rgba(252,253,255,.97),rgba(238,245,254,.95))}}
+@media (max-width:820px){.m-replay{width:26px;height:26px}.m-replay svg{width:14px;height:14px}.m-dock{bottom:14px}}
+@media (max-width:360px){#today-date{display:none}.m-replay{margin-left:0}}
+@media (max-width:560px){.m-dock{gap:4px;padding:5px 7px 8px}.m-dock button{padding:6px 9px;font-size:10.5px}.m-dock button i{font-size:8.5px}.hero .greeting-header .section-kicker::before{padding:3px 6px;font-size:9px;letter-spacing:.06em}}
+@media (prefers-reduced-motion:reduce){
+.m-intro,.m-replay{display:none !important}
+.m-reveal{opacity:1 !important;transform:none !important;transition:none !important}
+.view.active{animation:none !important}
+.view.active::after{display:none}
+button.m-glow:active{transform:none}
+.m-capsule.is-ready{transition:none}
+.m-dock{transition:none}
+}

@@ -1,0 +1,104 @@
+/* 所有动画放在图形外层，裁切、脸和装扮始终使用同一套画布坐标。 */
+:host {
+  display: block;
+  width: var(--pal-size, 240px);
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  cursor: grab;
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+:host(:focus-visible) {
+  outline: 2px solid #647fd9;
+  outline-offset: 3px;
+  border-radius: 50%;
+}
+:host([static]), :host([aria-hidden="true"]) {
+  cursor: default;
+  pointer-events: none;
+  touch-action: auto;
+}
+.stage, svg { display: block; width: 100%; height: 100%; }
+svg { overflow: visible; pointer-events: none; }
+.stage {
+  transform: translate(var(--dx, 0px), var(--dy, 0px));
+  transition: transform .46s cubic-bezier(.23, 1.43, .39, 1);
+}
+.stage.drag { cursor: grabbing; transition: none; }
+.veil, .spark, .happy, .sleep, .thinking { display: none; }
+.has-image .veil { display: inline; }
+.has-image .finish { opacity: .54; }
+.has-image .expression > path {
+  filter: drop-shadow(0 0 1.5px white);
+}
+.outfit:not(:empty) { filter: drop-shadow(0 1.3px 1.2px rgb(28 48 118 / 22%)); }
+:host([static]) .outfit, :host([aria-hidden="true"]) .outfit { filter: none; }
+
+:host([mood="sleep"]) .eyes,
+:host([mood="thinking"]) .smile,
+:host([mood="happy"]) .smile,
+.pet .smile, .pet .sleep, .pet .thinking { display: none; }
+:host([mood="sleep"]) .stage:not(.pet) .sleep,
+:host([mood="thinking"]) .stage:not(.pet) .thinking,
+:host([mood="happy"]) .happy,
+:host([mood="sleep"]) .pet .eyes,
+.pet .happy, .pet .spark { display: inline; }
+:host([mood="thinking"]) .eyes { transform: translate(2px, -4px); }
+:host([mood="sleep"]) .smile { transform: translateY(3px) scale(.68); transform-origin: 120px 129px; }
+
+.figure { transform-origin: 120px 204px; }
+.eyes { transform-origin: 120px 111px; }
+.left-hand { transform-origin: 50px 132px; }
+.right-hand { transform-origin: 190px 132px; }
+.shadow { transform-origin: 120px 213px; }
+.spark { transform-origin: 120px 104px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .figure { animation: breathe 3.8s ease-in-out infinite; }
+  .eyes { animation: blink 5.2s ease-in-out infinite; }
+  :host([mood="thinking"]) .figure { animation: ponder 3.2s ease-in-out infinite; }
+  :host([mood="thinking"]) .eyes { animation: none; }
+  :host([mood="sleep"]) .figure { animation-duration: 5.6s; }
+  :host([mood="happy"]) .figure, .stage.pet .figure { animation: hop .92s ease-in-out infinite; }
+  :host([mood="happy"]) .shadow, .stage.pet .shadow { animation: shade .92s ease-in-out infinite; }
+  :host([mood="happy"]) .left-hand, .stage.pet .left-hand { animation: wave-left .46s ease-in-out infinite; }
+  :host([mood="happy"]) .right-hand, .stage.pet .right-hand { animation: wave-right .46s ease-in-out infinite; }
+  .stage.pet .spark { animation: sparkle .96s ease-out both; }
+}
+:host([static]) *, :host([aria-hidden="true"]) * { animation: none !important; transition: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  .stage { transition: none; }
+}
+
+@keyframes breathe {
+  0%, 100% { transform: none; }
+  50% { transform: scale(1.012, 1.023); }
+}
+@keyframes blink {
+  0%, 44%, 48%, 91%, 95%, 100% { transform: scaleY(1); }
+  46%, 93% { transform: scaleY(.08); }
+}
+@keyframes ponder {
+  0%, 100% { transform: rotate(-3deg); }
+  55% { transform: rotate(4deg); }
+}
+@keyframes hop {
+  0%, 100% { transform: none; }
+  17% { transform: scale(1.05, .93); }
+  47% { transform: translateY(-10px) scale(.99, 1.01); }
+  74% { transform: scale(1.035, .95); }
+}
+@keyframes shade {
+  0%, 100% { transform: none; }
+  47% { transform: scale(.76, .8); opacity: .63; }
+}
+@keyframes wave-left { 50% { transform: rotate(38deg); } }
+@keyframes wave-right { 50% { transform: rotate(-38deg); } }
+@keyframes sparkle {
+  0% { transform: scale(.64); opacity: 0; }
+  40% { transform: scale(1); opacity: 1; }
+  100% { transform: translateY(-12px) scale(1.08); opacity: 0; }
+}

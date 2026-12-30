@@ -1,0 +1,7 @@
+{
+  "apiKey": "",
+  "model": "",
+  "baseUrl": "https://discovery-api.intern-ai.org.cn/v1",
+  "timeoutMs": 45000,
+  "requestsPerMinute": 10
+}

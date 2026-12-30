@@ -1,0 +1,108 @@
+芽迹 Trace 个人非商业自用许可协议 1.0
+Trace Personal Non-Commercial Use License 1.0
+
+Copyright (c) 2026 shijinkun
+保留所有未明确授予的权利。All rights not expressly granted are reserved.
+
+一、适用范围
+
+本协议适用于本仓库中权利人有权许可的原创代码、文档、界面设计、图形及演示素材
+（下称“本作品”），包括其全部或部分。第三方组件依各自的许可使用。具体说明见
+THIRD_PARTY_NOTICES.md。本协议不改变第三方对其作品授予的权利，也不取得用户
+对其个人笔记、对话或上传内容的权利。
+
+二、允许的个人使用
+
+在遵守本协议的条件下，权利人授予自然人一项免费、非独占、不可转让、不可再许可
+的有限许可。你可仅为本人非商业学习和个人自用，在自己控制且仅限本人访问的环境
+中下载、复制、研究、运行、测试、私下修改本作品并保留必要的私人备份。所有副本及
+修改版须保留本协议、原版权声明及第三方声明。修改不扩大本协议授予的权利。
+
+三、未获许可的用途
+
+除第四条所列情况或另有权利人事先书面许可外，以下行为均不获许可。
+
+1. 任何直接或间接商业用途，包括销售、出租、收费服务、广告变现、付费课程、商业
+   产品集成、客户交付，以及在商业机构内部用于业务或生产。
+2. 向他人提供、发布、再分发、再许可或转让本作品或其修改版，包括分享源码包、
+   编译产物、镜像、可下载副本，或将其中的原创部分并入其他项目对外发布。
+3. 为他人或组织安装、部署、托管或运营本作品或其修改版，或使他人能够使用其实例、
+   接口或服务。此项限制同样适用于免费、公益、校园、班级、社团、团队和内网场景。
+4. 以组织名义或为组织的活动使用本作品，即使该组织不以营利为目的。
+
+可以分享指向原仓库的普通链接。个人获得源代码或自行修改本作品，不代表获得商标
+许可或以原作者名义提供产品的权利。
+
+四、平台条款与法定权利
+
+本协议不限制适用法律规定的不可排除的权利，也不限制权利人依 GitHub 服务条款
+已向平台或用户授予的权利，包括在 GitHub 功能及条款允许的范围内查看和 Fork
+公开仓库。仅因仓库公开或可以 Fork，不会额外授予商业使用、再分发或为其他人
+提供服务的许可。
+
+五、终止与免责声明
+
+违反本协议时，本协议授予的许可自动终止。你应立即停止依本协议使用本作品，并
+删除仅依本协议有权持有的副本。在适用法律允许的最大范围内，本作品按现状提供，
+不附任何明示或默示的保证，权利人不就使用或无法使用本作品所致的损失承担责任。
+本协议不排除法律规定不得免除的责任。中英文如有不一致，以中文为准。
+
+---------------------------------------------------------------------------
+
+1. Scope
+
+This license covers all or part of the original code, documentation, interface
+designs, graphics and demonstration materials in this repository that the
+rights holder is entitled to license (the "Work"). Third-party components
+remain under their own licenses. See THIRD_PARTY_NOTICES.md. This license
+does not change third-party grants or claim rights in your personal notes,
+conversations or uploads.
+
+2. Permitted personal use
+
+Subject to these terms, the rights holder grants individuals a free, limited,
+non-exclusive, non-transferable and non-sublicensable license solely for their
+own non-commercial personal use and study. You may download, copy, study, run,
+test, privately modify and keep necessary private backups of the Work in an
+environment you control that only you can access. Retain this license and all
+copyright and third-party notices in every copy and modification. Modifications
+do not expand the rights granted here.
+
+3. Uses outside this grant
+
+Except as stated in Section 4 or with separate prior written permission from
+the rights holder, this license does not permit any of the following.
+
+1. Direct or indirect commercial use, including sale, rental, paid services,
+   advertising revenue, paid courses, commercial product integration, client
+   deliverables or internal business or production use in a commercial entity.
+2. Providing, publishing, redistributing, sublicensing or transferring the Work
+   or its modifications to others, including source packages, binaries, images,
+   downloadable copies or original portions published within other projects.
+3. Installing, deploying, hosting or operating the Work or a modification for
+   any other person or organization, or allowing others to use an instance,
+   API or service. This applies even to free, charitable, campus, classroom,
+   club, team and private-network deployments.
+4. Using the Work on behalf of or for the activities of any organization,
+   including a nonprofit.
+
+You may share a normal link to the original repository. Obtaining or modifying
+the Work grants no trademark rights or right to act in the author's name.
+
+4. Platform terms and statutory rights
+
+This license does not limit rights that cannot be excluded by applicable law
+or rights already granted to GitHub or its users under the GitHub Terms of
+Service, including viewing and forking a public repository as permitted by
+GitHub's functionality and terms. Public access or the ability to fork grants
+no additional rights to commercial use, redistribution or serving others.
+
+5. Termination and disclaimer
+
+A breach automatically terminates the permissions granted by this license.
+Immediately stop using the Work under this license and delete copies held
+solely under this grant. To the maximum extent permitted by applicable law,
+the Work is provided as is, without express or implied warranties, and the
+rights holder is not liable for losses resulting from use or inability to use
+the Work. Liability that cannot legally be excluded is unaffected. The Chinese
+text controls if the two versions differ.

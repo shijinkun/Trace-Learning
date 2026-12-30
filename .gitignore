@@ -1,0 +1,76 @@
+# 依赖
+node_modules/
+.pnpm-store/
+
+# 发布产物
+dist/
+*.tar.gz
+*.tar.gz.sha256
+
+# 本地环境与私密配置
+.env
+.env.*
+*.env
+*.env.*
+.envrc
+.envrc.*
+!/.env.example
+*.local.json
+*.local.json.*
+runtime.json
+runtime.json.*
+credentials*.json
+secrets*.json
+.npmrc
+.netrc
+*.pfx
+*.pem
+*.key
+*.p12
+*.jks
+
+# 运行期数据（线上放在外部数据目录，不进仓库）
+data/
+var/
+storage/
+uploads/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-*
+*.sqlite3
+
+# 日志与缓存
+logs/
+*.log
+.cache/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+tmp/
+.tmp/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# 本机专用服务配置
+duanyan.local.json
+
+# 只发布经过核对的演示素材，不收集本机录屏、工作区或发布包
+.screenshots/
+.trae*/
+*.zip
+*.sqlite3-*
+*.db-journal
+*.bak
+*~
+*.tmp
+*.local
+*.log.*
+*.har
+*.dump

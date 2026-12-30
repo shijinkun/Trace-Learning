@@ -1,0 +1,86 @@
+@charset "UTF-8";
+
+/* 芽迹 · 学习小组入口层（entry.css）
+   只负责入口识别与宽度适配：主导航第 2 项、首屏「学习小组」按钮、右栏新入口占位、
+   7 个菜单的单行排布、首屏三按钮成排、右栏 4 段的平板 2×2 / 手机单列。
+   组页内容、伙伴与装扮逻辑分别由 group-ui.css / companion.css 及既有脚本负责，这里不改动。 */
+
+/* ---------- 一、首屏「学习小组」按钮：适度蓝紫，醒目但不压过「开始复习」 ---------- */
+.hero .hero-actions { flex-wrap: nowrap; }
+
+.hero .entry-group-button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 48px; padding: 0 22px; border: 1px solid rgba(255, 255, 255, .5); border-radius: 999px;
+  background: linear-gradient(135deg, #5b62e8 0%, #7a63f2 55%, #9b7cff 100%);
+  color: #fdfdff; font-size: 13.5px; font-weight: 500; letter-spacing: .04em; white-space: nowrap;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), inset 0 -12px 20px -14px rgba(36, 26, 132, .8),
+    0 16px 30px -18px rgba(88, 74, 214, .9);
+  transition: transform .2s ease, filter .2s ease;
+}
+.hero .entry-group-button:hover { filter: brightness(1.06) saturate(1.04); transform: translateY(-1px); }
+.hero .entry-group-button svg { width: 17px; height: 17px; opacity: .95; }
+
+/* ---------- 二、主导航：≥1025px 七项单行并排 ---------- */
+.sidebar .nav-item.nav-group { color: #3b3f9e; }
+.sidebar .nav-item.nav-group svg { color: #6a5cf0; opacity: .95; }
+.sidebar .nav-item.nav-group:hover { background: rgba(126, 118, 255, .14); color: var(--crystal-indigo-deep); }
+.sidebar .nav-item.nav-group.active { color: var(--crystal-indigo-deep); }
+
+@media (min-width: 1025px) {
+  .sidebar .main-nav { flex-wrap: nowrap; min-width: 0; }
+  .sidebar .nav-item { flex: 0 0 auto; }
+}
+
+/* 中等桌面：只收起图标并收紧间距，七个菜单仍在一行内 */
+@media (min-width: 1025px) and (max-width: 1120px) {
+  .sidebar .main-nav { gap: 0; }
+  .sidebar .nav-item { gap: 6px; padding: 8px 9px; font-size: 12.5px; }
+  .sidebar .nav-item svg { display: none; }
+}
+
+/* 901～1024px：首屏仍是双列，三个按钮仍能成排 */
+@media (min-width: 901px) and (max-width: 1024px) {
+  .hero .hero-actions { gap: 9px; }
+  .hero #start-review,
+  .hero .entry-group-button { padding: 0 15px; font-size: 13px; }
+  .hero #start-review svg,
+  .hero .entry-group-button svg { width: 15px; height: 15px; }
+}
+
+/* ---------- 三、首屏按钮：手机端压缩字号、图标、间距与左右内距 ---------- */
+@media (max-width: 640px) {
+  .hero .hero-actions { gap: 8px; }
+  .hero #start-review { padding: 0 14px; font-size: 13px; }
+  .hero .entry-group-button { min-height: 44px; padding: 0 14px; font-size: 13px; }
+}
+
+@media (max-width: 420px) {
+  .hero .hero-actions { gap: 6px; }
+  .hero #start-review,
+  .hero .entry-group-button { min-height: 42px; padding: 0 10px; gap: 5px; font-size: 12px; letter-spacing: 0; }
+  .hero #start-review svg,
+  .hero .entry-group-button svg { width: 14px; height: 14px; }
+}
+
+@media (max-width: 360px) {
+  .hero .hero-actions { gap: 4px; }
+  .hero #start-review,
+  .hero .entry-group-button { padding: 0 8px; gap: 4px; font-size: 11.5px; }
+  .hero #start-review svg,
+  .hero .entry-group-button svg { width: 13px; height: 13px; }
+}
+
+/* ---------- 四、右栏 4 段：平板 2×2，手机保持单列 ---------- */
+/* 内容未接入前不留下空白分隔块；其他任务写入内容后自动恢复 */
+#group-home:empty { display: none; }
+
+@media (min-width: 641px) and (max-width: 1060px) {
+  .right-rail { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .right-rail > .rail-section {
+    margin: 0; padding: 14px 20px;
+    border-right: 1px solid rgba(12, 26, 55, .1); border-bottom: 1px solid rgba(12, 26, 55, .1);
+  }
+  .right-rail > .rail-section:nth-child(odd) { padding-left: 0; }
+  .right-rail > .rail-section:nth-child(even) { padding-right: 0; border-right: 0; }
+  .right-rail > .rail-section:nth-last-child(-n + 2) { padding-bottom: 10px; border-bottom: 0; }
+}

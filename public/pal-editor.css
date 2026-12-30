@@ -1,0 +1,311 @@
+/* 私有编辑器。所有控件都限定在原生对话框内。 */
+html:has(.pal-editor[open]) { overflow: hidden; }
+dialog.pal-editor {
+  --pe-ink: var(--crystal-ink, #0c1a37);
+  --pe-soft: #52658a;
+  --pe-accent: var(--crystal-indigo, #4a5ae0);
+  --pe-line: rgba(85, 113, 171, .20);
+  --pad: clamp(16px, 3.8vw, 26px);
+  width: min(656px, calc(100% - 24px));
+  max-width: none;
+  max-height: calc(100vh - 24px);
+  max-height: calc(100dvh - 24px);
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid rgba(255, 255, 255, .95);
+  border-radius: 30px;
+  color: var(--pe-ink);
+  background:
+    radial-gradient(115% 88% at 9% -30%, #fff 30%, transparent 90%),
+    radial-gradient(92% 108% at 85% 114%, #dedbff87, transparent 80%),
+    linear-gradient(145deg, #f3f8fff5, #e5edffed);
+  box-shadow: inset 0 1px 1px #fff, inset 0 -1px 0 #7d9fe939, 0 30px 90px -25px #1224547d;
+  -webkit-backdrop-filter: blur(30px) saturate(150%);
+  backdrop-filter: blur(30px) saturate(150%);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.pal-editor::backdrop {
+  background: linear-gradient(#19305847, #101f4a73);
+  -webkit-backdrop-filter: blur(7px);
+  backdrop-filter: blur(7px);
+}
+.pal-editor :is(p, h2) { margin: 0; }
+.pal-editor p { font-size: 12px; color: var(--pe-soft); }
+.pal-editor button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 16px;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  color: #344672;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.pal-editor svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.pal-editor :is(button, input, [tabindex]):focus-visible,
+.pal-editor-shapes input:focus-visible + span {
+  outline: 3px solid #6879efb8;
+  outline-offset: 3px;
+}
+.pal-editor-head, .pal-editor-foot, .pal-editor-upload-row, .pal-editor-tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.pal-editor-head {
+  justify-content: space-between;
+  padding: 17px var(--pad) 15px;
+}
+.pal-editor-head h2 { font-size: 21px; letter-spacing: .02em; }
+.pal-editor .pal-editor-close {
+  width: 38px;
+  min-height: 38px;
+  padding: 0;
+  border-color: white;
+  border-radius: 50%;
+  background: #ffffff90;
+  box-shadow: 0 3px 10px #4f62ba14;
+}
+.pal-editor-content {
+  display: grid;
+  grid-template-columns: minmax(0, .96fr) minmax(0, 1.04fr);
+  align-items: center;
+  gap: var(--pad);
+  padding: 0 var(--pad) 20px;
+}
+.pal-editor-stage {
+  --portrait-size: 238px;
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  align-content: center;
+  height: calc(var(--portrait-size) + 34px);
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 23px;
+  border: 1px solid #fff;
+  background:
+    radial-gradient(ellipse at 50% 49%, #ffffffec, #fff8 29%, transparent 62%),
+    radial-gradient(90% 90% at -5% 96%, #c1ebff, transparent 80%),
+    radial-gradient(83% 95% at 95% 12%, #ded4ff, transparent 82%),
+    linear-gradient(150deg, #d8eeff, #c5d2ff);
+  box-shadow: inset 0 0 20px #ffffff98, 0 6px 18px -15px #23338c7a;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.pal-editor-stage[tabindex] { cursor: grab; touch-action: none; }
+.pal-editor-stage[tabindex]:active { cursor: grabbing; }
+.pal-editor-stage trace-pal {
+  display: block;
+  width: min(var(--portrait-size), 100%);
+  height: auto;
+  aspect-ratio: 1;
+  pointer-events: none;
+}
+.pal-editor-stage::before, .pal-editor-stage::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 114%;
+  height: 44%;
+  top: 23%;
+  transform: rotate(-23deg);
+  border: 1px solid #ffffffa8;
+  border-radius: 50%;
+  box-shadow: 0 1px 0 #a4b8fa45, inset 0 9px 26px #ffffff46;
+}
+.pal-editor-stage::after { transform: rotate(18deg); width: 106%; border-color: #ffffff69; }
+.pal-editor-spark {
+  position: absolute;
+  z-index: -1;
+  top: 18%;
+  left: 13%;
+  width: 13px;
+  height: 13px;
+  background: #fff;
+  clip-path: polygon(50% 0, 64% 36%, 100% 50%, 64% 64%, 50% 100%, 36% 64%, 0 50%, 36% 36%);
+}
+.pal-editor-badge {
+  max-width: 92%;
+  overflow: hidden;
+  padding: 3px 15px;
+  margin: -10px 0 7px;
+  border-radius: 100px;
+  border: 1px solid #fffd;
+  background: #ffffffab;
+  box-shadow: 0 4px 18px #4e63bb19;
+  color: #293e70;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.pal-editor-tools { gap: 6px; margin-top: 6px; font-size: 12px; }
+.pal-editor-tools input {
+  flex: 1;
+  min-width: 32px;
+  margin: 0;
+  height: 32px;
+  accent-color: var(--pe-accent);
+  cursor: pointer;
+}
+.pal-editor-tools output { min-width: 4ch; font-variant-numeric: tabular-nums; }
+.pal-editor .pal-editor-reset, .pal-editor .pal-editor-remove {
+  min-height: 36px;
+  padding: 0 4px;
+  color: #3646ac;
+  font-weight: 500;
+  font-size: 13px;
+}
+.pal-editor-crop p { text-align: center; }
+.pal-editor-fields { display: grid; align-content: center; gap: 18px; }
+.pal-editor .pal-editor-pick {
+  flex: 1;
+  min-height: 47px;
+  border-color: #aebdf5;
+  color: #3244ad;
+  background: linear-gradient(175deg, #fff, #ebeeff);
+  box-shadow: inset 0 2px 2px #fff, 0 6px 16px -12px #3549907d;
+}
+.pal-editor-upload-row { margin-bottom: 7px; }
+.pal-editor-shapes { margin: 0; padding: 0; min-width: 0; border: none; }
+.pal-editor-shapes legend, .pal-editor-label {
+  display: block;
+  margin: 0 0 7px;
+  padding: 0;
+  color: #24355b;
+  font-weight: 600;
+}
+.pal-editor-shapes div { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
+.pal-editor-shapes label { position: relative; cursor: pointer; }
+.pal-editor-shapes input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.pal-editor-shapes span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  border-radius: 13px;
+  border: 1px solid var(--pe-line);
+  background: #ffffff80;
+  color: #455576;
+  font-size: 13px;
+}
+.pal-editor-shapes i {
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  background: linear-gradient(140deg, white, #d5dff8);
+}
+.pal-editor-shapes [value="drop"] + span i { border-top-right-radius: 22%; transform: rotate(-45deg) scale(.93); }
+.pal-editor-shapes [value="square"] + span i { border-radius: 5px; }
+.pal-editor-shapes input:checked + span {
+  color: #293ba9;
+  font-weight: 600;
+  background: linear-gradient(170deg, #f4f8ff, #d6ddff);
+  border-color: #6a7dea;
+  box-shadow: inset 0 1px 2px #fff, 0 3px 9px #708ad91a;
+}
+.pal-editor-shapes input:checked + span i { background: linear-gradient(140deg, #a7bdff, #5b68d6); }
+.pal-editor-namebox {
+  display: flex;
+  align-items: center;
+  padding: 0 13px;
+  border-radius: 13px;
+  border: 1px solid var(--pe-line);
+  background: #ffffffad;
+  box-shadow: inset 0 2px 5px #7688ca12;
+}
+.pal-editor-namebox:focus-within { outline: 3px solid #6879ef6b; border-color: #6a7dea; }
+.pal-editor-namebox #pal-name {
+  flex: 1;
+  width: 0;
+  min-height: 43px;
+  border: none;
+  outline: none;
+  padding: 0;
+  background: transparent;
+  font-size: 16px;
+}
+.pal-editor-namebox span { color: var(--pe-soft); font-size: 12px; font-variant-numeric: tabular-nums; }
+.pal-editor .pal-editor-error {
+  margin: 0 var(--pad) 12px;
+  color: #a13448;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.pal-editor-foot {
+  justify-content: flex-end;
+  padding: 15px var(--pad) 19px;
+  border-top: 1px solid #fff9;
+  background: #ffffff46;
+}
+.pal-editor-foot span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-right: auto;
+  color: var(--pe-soft);
+  font-size: 12px;
+}
+.pal-editor-foot svg { width: 15px; height: 15px; }
+.pal-editor .pal-editor-save {
+  min-width: 117px;
+  border-color: #4d60d7;
+  background: linear-gradient(130deg, #455ed5, #6551cb);
+  color: #fff;
+  box-shadow: inset 0 1px 1px #ffffff5e, 0 8px 19px -7px #5264d888;
+}
+@media (hover: hover) {
+  .pal-editor button:not(:disabled):hover { background-color: #fffd; }
+  .pal-editor .pal-editor-pick:hover, .pal-editor .pal-editor-save:hover { filter: brightness(1.045); }
+  .pal-editor .pal-editor-pick:hover, .pal-editor-shapes label:hover span { border-color: var(--pe-accent); }
+}
+@media (max-width: 596px) {
+  dialog.pal-editor { width: min(416px, calc(100% - 16px)); border-radius: 22px; }
+  .pal-editor-head { padding-block: 10px; }
+  .pal-editor-head h2 { font-size: 19px; }
+  .pal-editor-content { grid-template-columns: minmax(0, 1fr); gap: 13px; padding-bottom: 13px; }
+  .pal-editor-stage { --portrait-size: clamp(132px, 22vh, 190px); border-radius: 17px; }
+  .pal-editor-fields { gap: 12px; }
+  .pal-editor-upload-row { margin-bottom: 4px; }
+  .pal-editor-shapes legend, .pal-editor-label { margin-bottom: 4px; }
+  .pal-editor-foot { flex-wrap: wrap; gap: 8px; padding-block: 10px 13px; }
+  .pal-editor-foot span { flex-basis: 100%; justify-content: center; }
+  .pal-editor-foot .pal-editor-cancel { flex: 1; background: #ffffff8c; }
+  .pal-editor-foot .pal-editor-save { flex: 2; }
+  .pal-editor-crop p { font-size: 11px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pal-editor[open] { animation: pal-editor-appear .2s cubic-bezier(.22,.82,.31,1); }
+  .pal-editor button, .pal-editor-shapes span { transition: background-color .18s, border-color .18s, filter .18s; }
+}
+@keyframes pal-editor-appear {
+  from { opacity: 0; transform: translateY(8px) scale(.988); }
+  to { opacity: 1; transform: none; }
+}
+@media (forced-colors: active) {
+  .pal-editor-shapes input:checked + span { border: 3px solid Highlight; }
+}
